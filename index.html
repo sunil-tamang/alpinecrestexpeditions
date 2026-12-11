@@ -33,9 +33,9 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
 
   <section class="home-ground home-wrap" aria-labelledby="home-ground-title">
     <div class="home-ground-heading">
-      <div class="home-ground-index"><p>ATLAS / 001</p><svg viewBox="0 0 100 90" aria-hidden="true"><path d="M12 41C17 26 20 8 39 9c14 0 21 10 34 15 19 9 17 24 5 34-10 8-26 7-36 17C23 93 5 66 12 41Z"/><path d="M23 42c6-12 7-25 20-23 11 2 13 9 25 13 14 5 12 16 3 21-12 6-22 5-30 15-12 12-25-10-18-26Z"/><path d="M34 43c5-8 7-15 14-12 7 4 7 8 15 10 7 3 5 10-3 11-10 0-13 10-18 9-7-1-13-9-8-18Z"/></svg></div>
+      <div class="home-ground-index"><p>ALPINE CREST / 001</p><svg viewBox="0 0 100 90" aria-hidden="true"><path d="M12 41C17 26 20 8 39 9c14 0 21 10 34 15 19 9 17 24 5 34-10 8-26 7-36 17C23 93 5 66 12 41Z"/><path d="M23 42c6-12 7-25 20-23 11 2 13 9 25 13 14 5 12 16 3 21-12 6-22 5-30 15-12 12-25-10-18-26Z"/><path d="M34 43c5-8 7-15 14-12 7 4 7 8 15 10 7 3 5 10-3 11-10 0-13 10-18 9-7-1-13-9-8-18Z"/></svg></div>
       <h2 id="home-ground-title">Closer to the mountains.<br>Closer to the people.</h2>
-      <div class="home-ground-summary"><p>We live here. We guide here. Discover the Himalaya with the people who call it home.</p><a href="{% link about.html %}">The Atlas story</a></div>
+      <div class="home-ground-summary"><p>We live here. We guide here. Discover the Himalaya with the people who call it home.</p><a href="{% link about.html %}">The Alpine Crest story</a></div>
     </div>
     <figure class="home-ground-photo">
       <img src="{{ '/assets/css/images/treks/three-passes/1.jpg' | relative_url }}" alt="Mountain scenery from the Three Passes trek in Nepal" loading="lazy" width="2000" height="1200">
@@ -102,7 +102,7 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
 
   
   <section class="home-reviews home-wrap home-section" aria-labelledby="home-reviews-title" aria-roledescription="carousel">
-    <header class="home-reviews-heading"><div><p class="home-label">THE ATLAS EXPERIENCE</p><h2 id="home-reviews-title">Good company.<br>Lasting memories.</h2></div><p>Words from the trail.</p></header>
+    <header class="home-reviews-heading"><div><p class="home-label">THE ALPINE CREST EXPERIENCE</p><h2 id="home-reviews-title">Good company.<br>Lasting memories.</h2></div><p>Words from the trail.</p></header>
     <div class="home-reviews-track" id="home-reviews-track">
      {% for review in site.data.home-testimonials %}<figure class="home-review" data-review-index="{{ forloop.index0 }}"{% if forloop.index > 3 %} hidden{% endif %}>
       <span class="home-review-mark" aria-hidden="true">“</span><blockquote>{{ review.text }}</blockquote><figcaption><span class="home-review-avatar" aria-hidden="true">{{ review.name | slice: 0 | upcase }}</span><span><strong>{{ review.name }}</strong><span>{{ review.trip }}</span>{% if review.sample %}<small>Sample review</small>{% endif %}</span></figcaption>
