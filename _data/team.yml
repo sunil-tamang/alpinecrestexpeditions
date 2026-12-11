@@ -84,104 +84,6 @@
 
       year: 2022
 
-- name: Sonam Tshering Lama
-
-  role: Climbing Guide
-
-  photos: "assets/css/images/team/02.webp"
-
-  description: Sonam Tshering Lama is a professional climbing guide at Alpine Crest Expeditions with strong experience guiding clients on trekking peaks and high-altitude expeditions. He is known for his technical rope skills, safe guiding practices, and calm approach in challenging mountain environments. Sonam actively supports route preparation, summit coordination, and client safety, making him a dependable guide on both technical climbs and expedition-style ascents.
-
-  mountains:
-
-    - name: Everest
-
-      summited: 2
-
-      years: [2024, 2025]
-
-    - name: Ama Dablam
-
-      summited: 3
-
-      years: [2020, 2021, 2025]
-
-    - name: Lobuche
-
-      summited: 2
-
-      years: [2024, 2025]
-
-    - name: Island Peak
-
-      summited: 1
-
-      years: [2024]
-
-    - name: Pisang Peak
-
-      summited: 1
-
-      years: [2023]
-
-  slug: sonam-lama
-
-  category: field-staff
-
-  subcategory: climbing-guides
-
-  placeholder: false
-
-  trainings:
-
-    - course: Introductory Rock Climbing Training
-
-      institution: Nepal Mountaineering Instructors Association
-
-      year: 2022
-
-    - course: Basic Mountain Rescue Training
-
-      institution: Nepal Mountaineering Instructors Association
-
-      year: 2022
-
-    - course: Rock Level-1
-
-      institution: Nepal Mountaineering Instructors Association
-
-      year: 2022
-
-    - course: High Mountain Rescue Training
-
-      institution: Nepal Mountaineering Instructors Association
-
-      year: 2023
-
-    - course: Aspirant Mountain Guide – Component 1
-
-      institution: Nepal National Mountain Guide Association (NNMGA)
-
-      year: 2024
-
-    - course: Aspirant Mountain Guide – Component 2
-
-      institution: Nepal National Mountain Guide Association (NNMGA)
-
-      year: 2024
-
-    - course: Aspirant Mountain Guide – Component 3
-
-      institution: Nepal National Mountain Guide Association (NNMGA)
-
-      year: 2024
-
-    - course: First-Aid
-
-      institution: Himalayan Medics
-
-      year: 2024
-
 - name: Dawa Sherpa
 
   role: Climbing Guide
@@ -256,63 +158,11 @@
 
       year: 2024
 
-# Managing Director — links to the existing individual profile.
-
-
-
-# SAMPLE / PLACEHOLDER — Managing Director
-# Mountain summits and years below are fictional.
-
-- name: "Singi Lama"
-  slug: "singi-lama"
-  role: "Managing Director"
-  category: "board-of-directors"
-  placeholder: false
-  photos: "assets/css/images/team/04.jpeg"
-
-  description: >-
-    Singi Lama serves as the Managing Director of Alpine Crest
-    Expedition, overseeing company operations, expedition planning,
-    and team coordination. With a background in mountaineering
-    and experience in Nepal's Himalayan tourism industry, he works
-    closely with mountain guides, local partners, and expedition
-    teams to deliver well-organized and professionally managed
-    journeys. His focus is on safety, reliable operations,
-    and meaningful mountain experiences.
-
-  mountains:
-    - name: Everest
-      summited: 2
-      years: [2018, 2022]
-
-    - name: Manaslu
-      summited: 1
-      years: [2019]
-
-    - name: Ama Dablam
-      summited: 3
-      years: [2017, 2020, 2023]
-
-    - name: Himlung Himal
-      summited: 1
-      years: [2021]
-
-    - name: Lobuche
-      summited: 4
-      years: [2016, 2018, 2021, 2024]
-
-    - name: Island Peak
-      summited: 3
-      years: [2015, 2019, 2022]
-
-    - name: Mera Peak
-      summited: 2
-      years: [2017, 2023]
-
-  trainings:
-    - course: "Basic Mountaineering Course"
-      institution: "Nepal Mountaineering Association"
-      year: 2015
+- name: Sandip Gabuja
+  slug: sandip-gabuja
+  role: Director
+  category: board-of-directors
+  description: Sandip Gabuja is the director of Alpine Crest Expeditions.
 
 # SAMPLE / PLACEHOLDER — Operations Director*
 
@@ -524,8 +374,6 @@
 
   placeholder: true
 
-  photos: "assets/css/images/team/02.webp"
-
   description: "Kiran is a sample research & development head profile supporting the office team and the preparation of Himalayan journeys."
 
   placeholder_note: "Fictional sample profile. Local portrait reused for layout only; replace name, role, biography and photograph before publication."
@@ -559,8 +407,6 @@
   category: "office-staff"
 
   placeholder: true
-
-  photos: "assets/css/images/team/04.jpeg"
 
   description: "Rohan is a sample it head profile supporting the office team and the preparation of Himalayan journeys."
 
@@ -782,8 +628,6 @@
 
   placeholder: true
 
-  photos: "assets/css/images/team/02.webp"
-
   description: "Lhakpa is a fictional sample high altitude cook profile for the Field Staff directory. Biography, experience and any qualifications must be replaced with verified information."
 
   placeholder_note: "Fictional sample profile. Local portrait reused for layout only; replace name, role, biography and photograph before publication."
@@ -821,8 +665,6 @@
   category: "field-staff"
 
   placeholder: true
-
-  photos: "assets/css/images/team/04.jpeg"
 
   description: "Sita is a fictional sample trekking guide profile for the Field Staff directory. Biography, experience and any qualifications must be replaced with verified information."
 
