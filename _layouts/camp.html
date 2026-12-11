@@ -2,7 +2,7 @@
 layout: 'default'
 slick_css: 'Yes'
 slick_js: 'Yes'
-author_name : " Atlas Alpine Expedition "
+author_name : " Alpine Crest Expeditions "
 tags : "CampingInKulluManali,HimachalPradesh"
 ---
 
@@ -105,19 +105,10 @@ tags : "CampingInKulluManali,HimachalPradesh"
 	<div class="content__right" id="scroll-to">
 		<div class="floater">
 				<span class="priceTag">FROM Rs.{{ page.price }}</span>
-				<button class="book_btn" onclick="imPop();" type="submit" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">BOOK NOW</button>
+				<a class="book_btn" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
-				<button class="book_btn enquiry" onclick="javascript:alert('Contact Form NOT Found!');" type="submit" style="width: 100%;   border-radius: 360px;">ENQUIRY</button>
+				<a class="book_btn enquiry" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
 		</div>
 	</div>
 </div>
-
-
-<script src="https://js.instamojo.com/v1/checkout.js"></script>
-
-<script>
-function imPop(){
-    Instamojo.open('{{ page.bookLink}}');
-}
-</script>

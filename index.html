@@ -1,10 +1,10 @@
 ---
-seo_title: "Nepal Trekking & Himalayan Expeditions | Atlas Alpine Expedition"
+seo_title: "Nepal Trekking & Himalayan Expeditions | Alpine Crest Expeditions"
 layout: default
 homepage: true
-title: "Atlas Alpine Expedition | Guided Expeditions in the Himalaya"
+title: "Alpine Crest Expeditions | Guided Expeditions in the Himalaya"
 description: "A Nepal-based expedition company leading thoughtful climbs, treks, and wilderness journeys across the Himalaya. Meet our team and explore our climbing expeditions."
-keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam expedition, Atlas Alpine Expedition"
+keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam expedition, Alpine Crest Expeditions"
 ---
 <main class="home-main" id="main-content">
   <section class="home-landing" aria-labelledby="home-title" aria-roledescription="carousel" aria-label="Himalayan journeys">
@@ -61,7 +61,7 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
        {% for brand in site.data.brands %}<div class="home-brand"><img src="{{ brand.image | relative_url }}" alt="{% if copy == 1 %}{{ brand.name | escape }}{% endif %}" loading="lazy" width="150" height="60"></div>{% endfor %}
       </div>{% endfor %}
     </div></div>
-    <div class="home-brands-note"><p>Atlas Alpine Expedition.<br><span>Nepal-based expeditions, trekking, and alpine journeys.</span></p><button class="home-brands-toggle" type="button" aria-pressed="false">Pause logos</button></div>
+    <div class="home-brands-note"><p>Alpine Crest Expeditions.<br><span>Nepal-based expeditions, trekking, and alpine journeys.</span></p><button class="home-brands-toggle" type="button" aria-pressed="false">Pause logos</button></div>
   </section>
 
   <section class="home-journeys home-wrap home-section" id="expeditions" aria-labelledby="journey-heading">
@@ -119,7 +119,7 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
   <section class="home-quote home-wrap" aria-labelledby="home-quote-label">
     <h2 id="home-quote-label">A thought for the trail</h2>
     <blockquote>Up here, <strong>the world gets quieter</strong>. You notice your breath, <strong>the next foothold</strong>, <strong>the person beside you</strong>. And for a while, <strong>being here is enough</strong>.</blockquote>
-    <p class="home-quote-signature">ATLAS ALPINE / NEPAL</p>
+    <p class="home-quote-signature">ALPINE CREST / NEPAL</p>
   </section>
 
 
@@ -140,7 +140,7 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
       {% assign affiliation_names = 'Government of Nepal — Ministry of Culture, Tourism and Civil Aviation|Nepal Mountaineering Association|Nepal Tourism Board|Trekking Agencies’ Association of Nepal' | split: '|' %}
       {% for key in affiliation_keys %}{% assign affiliation_index = forloop.index0 %}{% for file in site.static_files %}{% if file.path contains '/images/affil/' and file.name contains key %}{% assign original_affiliation = site.data.optimized-images[file.path] %}{% unless original_affiliation %}<figure><img src="{{ file.path | relative_url }}" alt="" loading="lazy" width="110" height="90"><figcaption>{{ affiliation_names[affiliation_index] }}</figcaption></figure>{% endunless %}{% endif %}{% endfor %}{% endfor %}
     </div></div>
-    <div class="journal-editorial-foot"><span>ATLAS ALPINE / NEPAL</span><span aria-hidden="true"></span></div>
+    <div class="journal-editorial-foot"><span>ALPINE CREST / NEPAL</span><span aria-hidden="true"></span></div>
   </section>
 
 

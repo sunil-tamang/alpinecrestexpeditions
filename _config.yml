@@ -1,15 +1,20 @@
 
-# Atlas Alpine Expedition — Jekyll 4.4.x
+# Alpine Crest Expeditions — Jekyll 4.4.x
 
-title: "Atlas Alpine Expedition | Adventures and Tours in the Himalayas"
-name: "Atlas Alpine Expedition"
-email: atlasalpineexpedition@gmail.com
+title: "Alpine Crest Expeditions | Adventures and Tours in the Himalayas"
+name: "Alpine Crest Expeditions"
+email:
+phone:
+whatsapp:
+address: Kathmandu, Nepal
+social_links: {}
+form_endpoint:
 
 description: >-
   Nepal-based trekking, peak climbing, and Himalayan expeditions.
-  Plan your mountain journey with Atlas Alpine Expedition.
+  Plan your mountain journey with Alpine Crest Expeditions.
 
-url: "https://atlasalpineexpedition.com"
+url: "https://alpinecrestexpeditions.com"
 baseurl: ""
 
 permalink: slug
@@ -86,6 +91,12 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - Gemfile.backup
+  - Gemfile.save
+  - README.md
+  - sonam
+  - debug.html
+  - somthing.html
+  - vendor
   - Gemfile.lock.backup
   - Gemfile.lock.old
   - readme.md

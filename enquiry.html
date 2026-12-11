@@ -15,7 +15,7 @@ custom_css: inquiry.css
    <figure class="enquiry-trip-photo"><img id="sidebar-tour-image" src="{{ '/assets/css/images/bg/peakbg.webp' | relative_url }}" alt="Himalayan mountains and a high-altitude camp" width="1000" height="1300"><figcaption><p>YOUR TRIP</p><h2 id="sidebar-tour-name">Your Himalayan journey</h2></figcaption></figure>
    <div class="enquiry-trip-meta"><span id="enquiry-trip-duration" hidden></span><span id="enquiry-trip-category">Nepal</span><a id="enquiry-trip-link" href="{% link _activities/peak-climbing.html %}">Explore journeys</a></div>
   </aside>
-  <form class="enquiry-form" action="https://formsubmit.co/atlasalpineexpedition@gmail.com" method="POST" name="contact_form">
+  {% if site.form_endpoint %}<form class="enquiry-form" action="{{ site.form_endpoint | escape }}" method="POST" name="contact_form">
    <fieldset><legend>01 / About you</legend><div class="enquiry-fields">
     <div><label for="id_full_name">Full name</label><input id="id_full_name" name="full_name" type="text" placeholder="Your full name" autocomplete="name" required></div>
     <div><label for="id_email">Email address</label><input id="id_email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
@@ -31,10 +31,10 @@ custom_css: inquiry.css
    <input type="hidden" name="_next" value="{{ '/thanks/' | absolute_url }}"><input type="hidden" name="_captcha" value="false">
    <p class="enquiry-reassurance">This is an enquiry. No payment is required.</p>
    <button class="enquiry-submit" type="submit">Send enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
-   <p class="enquiry-whatsapp">Prefer to talk? <a href="https://wa.me/9779863683851">Chat on WhatsApp</a></p>
-  </form>
+   {% if site.whatsapp %}<p class="enquiry-whatsapp">Prefer to talk? <a href="{{ site.whatsapp | escape }}">Chat on WhatsApp</a></p>{% endif %}
+  </form>{% else %}{% include enquiry-contact.html %}{% endif %}
  </div>
- <div class="enquiry-signoff"><span>Atlas Alpine Expedition</span><span>Nepal</span></div>
+ <div class="enquiry-signoff"><span>Alpine Crest Expeditions</span><span>Nepal</span></div>
 </div>
 <script id="enquiry-tour-data" type="application/json">[
 {% assign enquiry_groups = 'trek-data,peak-data,7000m-data,8000m-data,bike-data,rock-data,rafting-data' | split: ',' %}

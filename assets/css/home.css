@@ -346,9 +346,9 @@
 .footer-landscape .footer-landscape-address { margin: 8px 0 0; }
 .footer-landscape-social { display: flex; gap: 9px; margin: 0 0 22px; }
 .footer-landscape-social a { display: grid; place-items: center; width: 31px; height: 31px; border: 1px solid #bfc3c6; border-radius: 5px; }
-.footer-landscape-social a[aria-label="Atlas Alpine on Instagram"] { color:#c13584; }
-.footer-landscape-social a[aria-label="Atlas Alpine on Facebook"] { color:#1877f2; }
-.footer-landscape-social a[aria-label="Chat with Atlas Alpine on WhatsApp"] { color:#128c7e; }
+.footer-landscape-social a[aria-label="Alpine Crest on Instagram"] { color:#c13584; }
+.footer-landscape-social a[aria-label="Alpine Crest on Facebook"] { color:#1877f2; }
+.footer-landscape-social a[aria-label="Chat with Alpine Crest on WhatsApp"] { color:#128c7e; }
 .footer-landscape-social a:hover { background: #fff; border-color: #111; }
 .footer-landscape-links { padding-top: 9px; }
 .footer-landscape-links h2 { margin: 0 0 23px; color: #111; }

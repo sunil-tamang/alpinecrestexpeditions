@@ -5,39 +5,7 @@ slick_js: 'Yes'
 author_name : " THE TRIPPY FROG "
 tags : "RaftingInKulluManali,HimachalPradesh"
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "The Trippy Frog",
-  "image": "{{ site.url }}/assets/css/images/{{ page.custom_bg | default: site.img }}",
-  "url": "{{ site.url }}{{ page.url }}",
-  "telephone": "+977-9863683851",
-  "priceRange": "$1000 - $10000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Makalbari",
-    "addressLocality": "KATHMANDU",
-    "postalCode": "44600",
-    "addressCountry": "NEPAL"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 32.039375,
-    "longitude": 77.1324272
-},
-"hasMap": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13525.534262300927!2d77.1349239!3d32.0588729!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x1c9c798dbeb6e498!2sTHE%20TRIPPY%20FROG!5e0!3m2!1sen!2sin!4v1579107517725!5m2!1sen!2sin\" width=\"600\" height=\"450\" frameborder=\"0\" style=\"border:0;\" allowfullscreen=\"\"></iframe>",
-"sameAs": [
-    "https://thetrippyfrog.com/activities/trekking/",
-    "https://www.facebook.com/thetrippyfrog/",
-    "https://twitter.com/thetrippyfrog",
-    "https://www.instagram.com/thetrippyfrog/",
-    "https://www.linkedin.com/in/thetrippyfrog/",
-    "https://in.pinterest.com/thetrippyfrog/",
-    "https://thetrippyfrog.com/"
-  ]
-}
-</script>
+
 
 
 <style> body{ height: 100% !important; }</style>
@@ -99,11 +67,16 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 					{% for i in (1..5) %}
 						{% assign subPath = page.title | remove: "Trek" | slugify | append: "/" %}
 						{% assign path = 'assets/css/images/rafting/' | append: subPath | relative_url %}
+						{% assign photo = path | append: i | append: '.jpg' | prepend: '/' | replace: '//', '/' -%}
+						{% assign photo = site.data.optimized-images[photo] | default: photo -%}
+						{% assign asset = site.static_files | where: 'path', photo | first -%}
+						{% if asset %}
 						<div class="magnific-img">
-							<a class="image-popup-vertical-fit" href="{% capture numbered_photo %}{{ path }}{{ i }}.jpg{% endcapture %}{% assign numbered_photo_key = numbered_photo | prepend: '/' | replace: '//', '/' %}{{ site.data.optimized-images[numbered_photo_key] | default: numbered_photo | relative_url }}" title="{{ page.title }}">
-								<img src="{% capture numbered_photo %}{{ path }}{{ i }}.jpg{% endcapture %}{% assign numbered_photo_key = numbered_photo | prepend: '/' | replace: '//', '/' %}{{ site.data.optimized-images[numbered_photo_key] | default: numbered_photo | relative_url }}" alt="{{ page.title }}" />
+							<a class="image-popup-vertical-fit" href="{{ photo | relative_url }}" title="{{ page.title }}">
+								<img src="{{ photo | relative_url }}" alt="{{ page.title }}" />
 							</a>
 						</div>
+						{% endif %}
 					{% endfor %}
 
 					</section>
@@ -260,9 +233,9 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 	<div class="content__right" id="scroll-to">
 		<div class="floater">
 				<span class="priceTag">FROM Rs.{{ page.price }}</span>
-				<button class="book_btn" onclick="imPop();" type="submit" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">BOOK NOW</button>
+				<a class="book_btn" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
-				<button class="book_btn enquiry" onclick="javascript:alert('Contact Form NOT Found!');" type="submit" style="width: 100%;   border-radius: 360px;">ENQUIRY</button>
+				<a class="book_btn enquiry" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
 		</div>
 	</div>
@@ -277,9 +250,9 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 		<div class="floater">
 				<span class="priceTag">FROM $.{{ trek.price }}</span>
 				<span class="priceTag">FROM $.<i class="fa fa-rupee-sign"></i>{{ trek.price }}</span>
-				<button class="book_btn" onclick="imPop();" type="submit" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">BOOK NOW</button>
+				<a class="book_btn" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
-				<button class="book_btn enquiry" onclick="javascript:alert('please contact us through Contact Page!');" type="submit" style="width: 100%;   border-radius: 360px;">ENQUIRY</button>
+				<a class="book_btn enquiry" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
 		</div>
 	</div> -->
@@ -290,7 +263,7 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 	<div class="">
 				<!-- <span class="priceTag">FROM $.{{ trek.price }}</span> -->
 				<!-- <span class="priceTag">FROM $.<i class="fa fa-rupee-sign"></i>{{ trek.price }}</span> -->
-				<button class="book_btn" onclick="imPop();" type="submit" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">BOOK NOW</button>
+				<a class="book_btn" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">ENQUIRE</a>
 				<br /><br />
 				
 				
@@ -315,7 +288,7 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 						<div id="popup">
 
 
-							<form autocomplete="off" action="https://formspree.io/f/xyzygkjj" method="POST" name="contact_form"  data-aos="fade-in">
+							{% if site.form_endpoint %}<form autocomplete="off" action="{{ site.form_endpoint | escape }}" method="POST" name="contact_form"  data-aos="fade-in">
 								<div class="text" style="color: #333 !important;">
 									<h2>{{ page.title }}</h2>
 									<p>Thank you for your interest, please complete the form below and we will be back to you as soon as possible..</p>
@@ -373,7 +346,7 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 								</fieldset>
 
 
-							</form>				
+							</form>{% else %}{% include enquiry-contact.html %}{% endif %}
 
 						</div>
 				</div>
@@ -399,31 +372,3 @@ tags : "RaftingInKulluManali,HimachalPradesh"
 		{% endfor %}
 	</div>
 </div>
-
-
-<!-- <script src="https://js.instamojo.com/v1/checkout.js"></script>
-
-<script>
-function imPop(){
-    Instamojo.open('{{ page.bookLink}}');
-}
-</script>
-
-
-<script type="text/javascript">
-  var acc = document.getElementsByClassName("accordion");
-  var i;
-
-  for (i = 0; i < acc.length; i++) {
-    acc[i].addEventListener("click", function() {
-      this.classList.toggle("active");
-      var panel = this.nextElementSibling;
-      if (panel.style.maxHeight){
-        panel.style.maxHeight = null;
-      } else {
-        panel.style.maxHeight = panel.scrollHeight + "px";
-      }
-    });
-  }
-
-</script> -->

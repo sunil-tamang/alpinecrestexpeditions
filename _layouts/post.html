@@ -2,55 +2,9 @@
 layout: default
 custom_css: news.css
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "url": "{{ site.url }}{{ page.url }}",
-  "name": {{ page.title | jsonify }},
-  "headline": {{ page.title | jsonify }},
-  "keywords": {{ page.tags | join: ',' | jsonify }},
-  "description": {{ page.excerpt | strip_newlines | strip | jsonify }},
-  "articleBody": {{ page.content | strip_html | jsonify }},
-  "datePublished": {{ page.date | jsonify }},
-  "dateModified": {{ page.last_modified_at | default: page.date | jsonify }},
-  "author": {
-    "@type": "Person",
-    "name": {{ page.author_name | jsonify }},
-    "email": {{ site.email | jsonify }}
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": {{ site.title | jsonify }},
-    "url": "{{ site.url }}",
-    "logo": {
-      "@type": "ImageObject",
-      "width": 32,
-      "height": 32,
-      "url": "{{ site.url }}/icon/favicon.ico"
-    }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ site.url }}{{ page.url }}"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "{{ site.url }}/assets/css/images/{{ page.custom_bg | default: site.img }}"
-},
-  "sameAs": [
-  "{{ site.url }}/activities/paragliding/",
-  "https://www.facebook.com/thealpineexpeditions/",
-  "https://twitter.com/thealpineexpeditions",
-  "https://www.instagram.com/thealpineexpeditions/",
-  "https://www.linkedin.com/in/thealpineexpeditions/",
-  "https://www.pinterest.com/thealpineexpeditions/",
-  "{{ site.url }}/"
-]
-}
-</script>
+
 <article class="news-article" aria-labelledby="news-article-title">
- <header class="news-heading news-article-heading"><div><p class="news-eyebrow">ATLAS ALPINE EXPEDITION · BLOG</p><h1 id="news-article-title">{{ page.title | escape }}</h1><p class="news-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% if page.author %}<span>By {{ page.author | escape }}</span>{% endif %}</p></div><p>{{ page.description | strip_html }}</p></header>
+ <header class="news-heading news-article-heading"><div><p class="news-eyebrow">ALPINE CREST EXPEDITIONS · BLOG</p><h1 id="news-article-title">{{ page.title | escape }}</h1><p class="news-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% if page.author %}<span>By {{ page.author | escape }}</span>{% endif %}</p></div><p>{{ page.description | strip_html }}</p></header>
  {% if page.categories.size > 0 %}<ul class="news-categories" aria-label="Article topics">{% for category in page.categories %}<li>{{ category | escape }}</li>{% endfor %}</ul>{% endif %}
  <div class="news-article-grid">
   <div class="news-body">{{ content }}</div>

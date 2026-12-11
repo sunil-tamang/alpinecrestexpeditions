@@ -14,10 +14,11 @@
  image.dataset.fallback = image.src;
  if (!tour && !mountain) return;
  const name = tour ? tour.title : mountain + ' Expedition';
- field.value = name;
- field.readOnly = true;
- // Preserve the selected trip in the submitted form without an extra visible field.
- document.getElementById('enquiry-tour-field').hidden = true;
+ if (field) {
+  field.value = name;
+  field.readOnly = true;
+  document.getElementById('enquiry-tour-field').hidden = true;
+ }
  document.getElementById('sidebar-tour-name').textContent = name;
  document.getElementById('enquiry-heading').textContent = tour?.group === 'trek-data' ? 'Let’s plan your trek.' : (!tour || ['peak-data','7000m-data','8000m-data'].includes(tour.group) || tour.group === 'rock-data') ? 'Let’s plan your climb.' : 'Let’s plan your journey.';
  if (tour) {
@@ -32,6 +33,7 @@
   }
  } else {
   document.getElementById('enquiry-trip-category').textContent = 'Expedition';
-  document.getElementById('id_user_remarks').value = 'I would like to enquire about an expedition to ' + mountain + '.';
+  const remarks = document.getElementById('id_user_remarks');
+  if (remarks) remarks.value = 'I would like to enquire about an expedition to ' + mountain + '.';
  }
 })();

@@ -1,8 +1,8 @@
-# Atlas Alpine Expedition — Codex project instructions
+# Alpine Crest Expeditions — Codex project instructions
 
 ## Project context
-- This is the Atlas Alpine Expedition website, built with Jekyll and deployed to GitHub Pages via GitHub Actions.
-- Current verified local environment: Ruby 3.3.x, Bundler 2.6.9, Jekyll 3.10.0, Liquid 4.0.4, `github-pages` gem.
+- This is the Alpine Crest Expeditions website, built with Jekyll and deployed to GitHub Pages via GitHub Actions.
+- Current verified local environment: Ruby 3.3.x, Jekyll 4.4.x, and the Bundler version in Gemfile.lock.
 - The website's existing design, content, navigation, styling, images, metadata, and links must be preserved unless the task explicitly asks to change them.
 
 ## Scope and efficiency
@@ -21,9 +21,9 @@
 
 ## Local verification
 - Preferred local commands (from repository root):
-  - `bundle _2.6.9_ check`
-  - `bundle _2.6.9_ exec jekyll build`
-  - `bundle _2.6.9_ exec jekyll serve`
+  - `bundle check`
+  - `bundle exec jekyll build`
+  - `bundle exec jekyll serve`
 - After modifications, run the most relevant available checks; run a Jekyll build for changes affecting site output.
 - Inspect the actual build errors and distinguish warnings from failures.
 - If checks cannot run, state why and what remains unverified.
@@ -38,4 +38,4 @@
 ## Workflow with the user
 - For small, well-defined changes, implement directly with a concise summary.
 - For potentially destructive or site-wide changes, provide a short plan and get approval first.
-- Keep implementation minimal, editorial, responsive, and consistent with the existing Atlas Alpine Expedition aesthetic rather than inventing a new template.
+- Keep implementation minimal, editorial, responsive, and consistent with the existing Alpine Crest Expeditions aesthetic rather than inventing a new template.

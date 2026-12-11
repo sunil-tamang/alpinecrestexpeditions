@@ -1695,7 +1695,7 @@
       {
         "file": "_layouts/default.html",
         "line": 167,
-        "text": "<a class=\"atlas-wordmark\" href=\"{{ '/' | relative_url }}\" aria-label=\"Atlas Alpine Expedition home\"><img src=\"{{ '/assets/css/images/logo.png' | relative_url }}\" alt=\"Atlas Alpine Expedition\" width=\"901\" height=\"901\"></a>",
+        "text": "<a class=\"atlas-wordmark\" href=\"{{ '/' | relative_url }}\" aria-label=\"Alpine Crest Expeditions home\"><img src=\"{{ '/assets/css/images/logo.png' | relative_url }}\" alt=\"Alpine Crest Expeditions\" width=\"901\" height=\"901\"></a>",
         "confidence": "literal"
       }
     ],

@@ -150,7 +150,7 @@ def main():
     (output/'reference-changes.json').write_text(json.dumps(changes,indent=2))
     with (output/'inventory.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(records[0]));w.writeheader();w.writerows(records)
-    (output/'report.md').write_text(f'''# Atlas Alpine local image optimization
+    (output/'report.md').write_text(f'''# Alpine Crest local image optimization
 
 Original: {before/1024**2:.2f} MiB. Optimized delivery tree: {after/1024**2:.2f} MiB.
 Saved: {(before-after)/1024**2:.2f} MiB ({summary['savings_percent']}%).

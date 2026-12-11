@@ -1,4 +1,4 @@
-# Atlas Alpine local image optimization
+# Alpine Crest local image optimization
 
 Original: 372.63 MiB. Optimized delivery tree: 225.04 MiB.
 Saved: 147.59 MiB (39.61%).

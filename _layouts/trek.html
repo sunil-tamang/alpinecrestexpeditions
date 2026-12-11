@@ -2,7 +2,7 @@
 layout: 'default'
 slick_css: 'Yes'
 slick_js: 'Yes'
-author_name: "Atlas Alpine Expedition "
+author_name: "Alpine Crest Expeditions "
 custom_css: "trek.css"
 tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek, Langtang Valley Trek, Upper Mustang Trek, Manaslu Circuit Trek, Ghorepani Poon Hill Trek ,Gokyo Lakes Trek ,Kanchenjunga Base Camp Trek, Makalu Base Camp Trek"
 
@@ -43,7 +43,7 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
                     <p>Fill the form and get flat 20% Off on {{ page.title }}.</p>
                 </div>
 
-                <form  action="https://formspree.io/f/xyzygkjj" method="POST" name="contact_form">
+                {% if site.form_endpoint %}<form  action="{{ site.form_endpoint | escape }}" method="POST" name="contact_form">
 
                 <div class="textfield_wrapper">
                     <input  class="input_box" type="text" placeholder="Your Name" name="name" autocomplete="off" required >
@@ -65,7 +65,7 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
                     <p>Don't Worry, We won't spam you..</p>
                 </div>
 
-                </form>
+                </form>{% else %}{% include enquiry-contact.html %}{% endif %}
 
 
             </div>
@@ -361,9 +361,11 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 
 
 					<div class="" style="cursor:pointer;">
-						<a target='_blank' href='{{ site.url }}{{ trek.download }}' class='button'>
+						{% assign download_path = trek.download | replace: '//', '/' %}
+                        {% assign download_asset = site.static_files | where: 'path', download_path | first %}
+                        {% if download_asset %}<a target='_blank' href='{{ download_path | relative_url }}' class='button'>
 							<p class="trek-overview holo"  ><i class='fa fa-download'></i>&nbsp;&nbsp;Download Pdf Itinerary 	</p>
-							</a> <br />
+							</a>{% endif %} <br />
 					</div>
 
 
@@ -380,7 +382,7 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
                         const enquiryButton = document.getElementById('enquiry-button');
                         if (enquiryButton) {
                             enquiryButton.addEventListener('click', function() {
-                                const tourSlug = "{{ page.title-slug | uri_escape }}"; 
+                                const tourSlug = "{{ page.title-slug | uri_escape }}";
                                 const newUrl = `/enquiry/?tour_slug=${tourSlug}`;
                                 window.location.href = newUrl;
                             });
@@ -458,9 +460,9 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 				<div class="floater">
 						<span class="priceTag">FROM $.{{ trek.price }}</span>
 						<span class="priceTag">FROM $.<i class="fa fa-rupee-sign"></i>{{ trek.price }}</span>
-						<button class="book_btn" onclick="imPop();" type="submit" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">BOOK NOW</button>
+						<a class="book_btn" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   box-shadow: 0 0 13px #2f2f2f; border-radius: 360px;">ENQUIRE</a>
 						<br /><br />
-						<button class="book_btn enquiry" onclick="javascript:alert('please contact us through Contact Page!');" type="submit" style="width: 100%;   border-radius: 360px;">ENQUIRY</button>
+						<a class="book_btn enquiry" href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | default: page.slug | url_encode }}" style="width: 100%;   border-radius: 360px;">ENQUIRE</a>
 						<br /><br />
 				</div>
 			</div>
@@ -473,28 +475,7 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 </div>
 
 
-    <!-- <script>
-	function imPop(){
-		Instamojo.open('{{ trek.bookLink}}');
-	}
 
-
-    var acc = document.getElementsByClassName("accordion");
-    var i;
-
-    for (i = 0; i < acc.length; i++) {
-      acc[i].addEventListener("click", function() {
-        this.classList.toggle("active");
-        var panel = this.nextElementSibling;
-        if (panel.style.maxHeight){
-          panel.style.maxHeight = null;
-        } else {
-          panel.style.maxHeight = panel.scrollHeight + "px";
-        }
-      });
-    }
-
-    </script> -->
 
 
 <div class="trip-availability"><div><h2>Have a date in mind?</h2><p>Tell us your plans. We’ll take it from there.</p></div><a href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | url_encode }}">Ask about availability</a></div>

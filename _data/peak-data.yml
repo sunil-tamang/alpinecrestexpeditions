@@ -19,7 +19,6 @@ lobuche-peak:
   photos: "assets/css/images/peak-climbing/lobuche-peak/banner.webp"
   popular: "Y"
   price: "3,150.00"
-  bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
   description: "Lobuche East Peak (6,119m) is a bit more challenging than other trekking peaks, located in the Khumbu region of Nepal. This peak requires professional mountaineering skills. Climbers will navigate steep rocky terraces and snow slopes just below the main glaciers on the southwest face of Lobuche East. The route follows a sharp snow ridge to the summit ridge, then continues northwest towards the main summit, passing several small snow bumps and reaching a notch. The final ascent involves climbing steep and quite difficult snow slopes to the summit. The view from the summit is superb, with many mountains of the Rongbuk side of Tibet visible as well."
   excerpt: "Lobuche East Peak (6,119m) is a challenging climb in the Khumbu region of Nepal, requiring professional mountaineering skills. The ascent involves steep rocky terraces, snow slopes, and a sharp snow ridge leading to a stunning summit view of surrounding peaks and the Rongbuk side of Tibet."
   video: "<iframe width='100%' class='vid' height='400' src='https://www.youtube.com/embed/AveNKYI7p3I?si=Jd-FEVrs8AujeXpC' frameborder='0' allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe>"
@@ -98,7 +97,6 @@ mera-peak:
   photos: "assets/css/images/peak-climbing/mera-peak/banner.webp"
   popular: "Y"
   price: "3,100.00"
-  bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
   description: "Mera Peak (6,654m) is the highest peak among the trekking peaks listed by the Nepal Mountaineering Association (NMA). Located in the Hinku Valley, it offers a true mountaineering experience with stunning panoramic views. Various routes access Mera Peak, but we offer the most dramatic one, providing adventurers with an unforgettable journey. From the summit, you'll enjoy breathtaking vistas including Chamlang, Kangchenjunga, Makalu, Baruntse to the east, and Cho-Oyu, Ama Dablam, Kangtega to the west. Everest can be seen to the north over the massive unclimbed south face of Lhotse and the Nuptse ridge."
   excerpt: "Mera Peak (6,654m) stands as the highest among Nepal's trekking peaks, offering adventurers a true mountaineering experience. With stunning panoramic views of surrounding peaks, it promises an unforgettable journey through the Hinku Valley."
   video: "<iframe width='100%' class='vid' height='400' src='https://www.youtube.com/embed/9jSCnohR6DE?si=N7SSD0m7KvoOekVs' frameborder='0' allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe>"
@@ -179,7 +177,6 @@ ama-dablam:
     price: "7,500.00"
     photos: "assets/css/images/peak-climbing/ama-dablam/banner.webp"
 
-    bookLink: "https://www.instamojo.com/thetrippyfrog/ama-dablam-expedition/"
 
     description: "Ama Dablam, standing at 6,812 meters, is one of Nepal's most iconic and beautiful peaks, often called the 'Matterhorn of the Himalayas.' Located in the Khumbu region near Everest, Ama Dablam offers a blend of high-altitude experience and technical rock, snow, and ice climbing. The standard South-West Ridge route, first ascended in 1961, is the most popular and requires excellent physical conditioning and technical skills. This expedition not only presents a climbing challenge but also offers cultural immersion as trekkers pass through picturesque Sherpa villages, ancient monasteries, and lush rhododendron forests. The panoramic views from the summit include Everest, Lhotse, and Makalu, making this a truly unforgettable adventure."
 
@@ -268,7 +265,6 @@ island-peak:
   popular: "Y"
   price: "3,150.00"
 
-  bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
 
   description: "Island Peak, also known as Imja Tse, is one of the most popular trekking peaks. Located in the heart of the Khumbu region, it offers climbers an exhilarating experience with stunning views of the Himalayas. Named Island Peak by Eric Shipton's team in 1951 due to its appearance as an island in a sea of ice, it was later renamed Imja Tse in 1983. The peak was first summited by a Swiss team in 1956 as a training exercise for Mount Everest and Lhotse."
 
@@ -379,7 +375,6 @@ pisang-peak:
     popular: "Y"
     price: "3,500.00"
 
-    bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
 
     description: "Pisang Peak (6,091m) is a popular trekking peak located in the Annapurna region of Nepal. The climb involves navigating rocky trails and steep snow slopes. The ascent offers stunning views of the surrounding Annapurna range and the beautiful landscapes of the region. Pisang Peak is an excellent choice for those looking to advance their mountaineering skills in the Himalayas."
 
@@ -492,7 +487,6 @@ tharpu-peak:
     # popular: "Y"
     price: "2200"
 
-    bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
 
     description: "Tharpu Chuli, also known as Tent Peak, is situated in the Annapurna Region. The base of this peak is a short walk through the stunningly beautiful route to Annapurna Base Camp. The normal route to the summit is relatively easy but requires basic climbing techniques. The summit offers superb views of the entire Annapurna massif as well as Machhapuchhare (Fish Tail), Hiunchuli, Singu Chuli, and Gangapurna."
 

@@ -2,7 +2,7 @@
 
 Implemented without changing page layouts, public trip URLs, or visible trip copy:
 
-- Corrected site.name to Atlas Alpine Expedition and removed unsupported wording from the default description.
+- Corrected site.name to Alpine Crest Expeditions and removed unsupported wording from the default description.
 - Corrected robots.txt to advertise this site's XML sitemap instead of above8000.com.
 - Added a shared SEO head: escaped/normalized descriptions, branded titles, a single robots directive and canonical URL, Open Graph and Twitter metadata, and verified local sharing-image fallbacks.
 - Added Organization, WebSite and page/article structured data using known company information. Removed outdated TouristInformationCenter blocks with conflicting names, unverified price ranges, addresses and contact details.

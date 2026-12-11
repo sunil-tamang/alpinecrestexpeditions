@@ -1,4 +1,4 @@
-name: Deploy Atlas Alpine Expedition to GitHub Pages
+name: Deploy Alpine Crest Expeditions to GitHub Pages
 
 on:
   push:
@@ -27,13 +27,13 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
       - name: Build Jekyll site
         env:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --destination _site
+
+      - name: Check generated SEO metadata
+        run: python3 scripts/check-seo.py _site
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4

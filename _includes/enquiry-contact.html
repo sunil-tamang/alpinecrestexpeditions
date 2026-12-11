@@ -1,0 +1,9 @@
+<div class="resource-contact-info">
+  {% if site.email %}
+    <a href="mailto:{{ site.email | escape }}">Email our team</a>
+  {% elsif site.whatsapp %}
+    <a href="{{ site.whatsapp | escape }}">Chat on WhatsApp</a>
+  {% else %}
+    <p>Online enquiries are currently unavailable.</p>
+  {% endif %}
+</div>

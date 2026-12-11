@@ -11,7 +11,6 @@ beas-kund:
     popular: "Y"
     price: "8500"
     
-    bookLink: "https://www.instamojo.com/thetrippyfrog/beas-kund-trek-ab0ba/"
 
     description: "Beas Kund is origin of the mighty Beas river. It's a beautiful glacial lake forming the Beas river which gives life to millions of people in the Himalayas"
 
@@ -47,7 +46,6 @@ bhrigu-lake:
     groupSize: "10"
     popular: "Y"
     price: "7500"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/bhrigu-lake-trek-d2d71/"
 
     description: "Nestled amidst the majestic Himalayas, lies the stunning Brighu Lake, an alpine wonderland that beckons adventurers and nature lovers alike. Situated at an altitude of 14,009 feet, this serene lake is named after the great sage Maharishi Bhrigu, one of the seven sages of Hindu mythology. Legend has it that he meditated by the lake, and even today, pilgrims visit the lake to seek blessings and soak in its divine energy."
 
@@ -86,7 +84,6 @@ chandrakhani-pass:
     groupSize: "10"
     popular: "Y"
     price: "8000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/chandrakhani-pass-trek-0f740/"
 
     description: "Chandrakhani pass is a beautiful &amp; calm pass at an altitude of 12,007 Ft. located in Kullu valley of Himachal Pradesh. The top of Chandrakhani pass offers the fabulous  view of Deo Tibba, Pir Panjal and Parvati valley."
 
@@ -121,7 +118,6 @@ dehnasar-lake:
     groupSize: "10"
     popular: "Y"
     price: "10000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/dehana-sar-lake-trek-6eb6e/"
 
     description: "Dehna-sar a high altitude alpine lake situated deep inside the snow caped mountains of Lug valley, a beautiful village just 20 km from Kullu town."
 
@@ -157,7 +153,6 @@ deo-tibba-base-camp:
     groupSize: "10"
     popular: "Y"
     price: "15500"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/deo-tibba-base-camp-trek-ac5c6/"
 
     description: "Deo Tibba peak is one of the highest mountain peaks in Kullu valley also known as the Throne of Gods at altitude of 20,013 Ft"
 
@@ -196,7 +191,6 @@ fungni-top:
     groupSize: "10"
     popular: "Y"
     price: "6000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/fungni-top-trek-40fec/"
 
     description: "Fungni top is one of the most sacred and beautiful virgin trek which only a few trekkers have explored. Locals have named this mountain after Goddess Fungani, who they believe resides at the top of this mountain."
 
@@ -238,8 +232,6 @@ hampta-pass:
     popular: "Y"
     price: "8500"
 
-    bookLink: "https://thetrippyfrog.myinstamojo.com/product/2879037/hampta-pass-trek-a14bc/"
-    #  bookLink: "https://www.instamojo.com/thetrippyfrog/hampta-pass-trek-911aa/"
 
     description: "Hampta Pass the way to Heaven which is Spiti Valley's one of the most visited trekking place by the trekker's around the world."
 
@@ -293,7 +285,6 @@ kais-dhar:
     groupSize: "10"
     popular: "Y"
     price: "7500"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/kais-dhar-trek-a04fe/"
 
     description: "Kais Dhar is an extremly beautiful place, with grassy meadows and densely forested mountains just 10 km from Kullu town. It is one of the most beautiful and virgin place in Kullu-Manali, most of the times visited by locals for grazing thier cattles."
 
@@ -349,7 +340,6 @@ kufri:
     - content : "Challenge yourself with varied terrain and elevations on each ride"
     - content : "Indulge in the rich tapestry of Indian traditions"
 
-    bookLink: "https://www.instamojo.com/thetrippyfrog/kufri-trek-fa22a/"
 
     video: "<iframe width='100%' height='400' src='https://www.youtube.com/embed/dfg4wYH8mdQ?si=0ZtG1xI_c9mt9B_H' frameborder='0' allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe>"
 
@@ -390,7 +380,6 @@ lamadugh:
     groupSize: "10"
     popular: "Y"
     price: "5000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/lamadugh-trek/"
 
     description: "Lamadugh is the perfect location for chill out and be out of the hustle-bustle of crowded Manali town. This place is 7 KM away from Manali. The trek starts from the ancient Hidimba Devi Temple to the thick forest of deo-dar and pine-cone trees."
 
@@ -426,7 +415,6 @@ malana-village:
     groupSize: "10"
     popular: "Y"
     price: "6500"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/malana-trek-7522f/"
 
     description: "Malana - The mysterious and beautiful village located in the mountains of Parvati Valley famous for its unique culture and the Marijuana (A.K.A. Malana Cream)."
 
@@ -469,7 +457,6 @@ mantalai-lake:
     price: "12000"
     region: "India"
     walking: "5-7 hours"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/mantalai-lake-trek-35a4c/"
 
     description: "Mantalai Lake Trek is a popular Himalayan trek in the Indian state of Himachal Pradesh. The trek takes you through lush green meadows, dense forests, and rugged terrain to reach the beautiful Mantalai Lake, which is located at an altitude of 4,150 meters (13,615 feet). The trek is known for its breathtaking views of the snow-capped Himalayan peaks, crystal-clear streams, and pristine alpine forests...."
 
@@ -527,7 +514,6 @@ pin-parvati:
     groupSize: "10"
     popular: "Y"
     price: "35000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/pin-parvati-trek/"
 
     description: "Pin paravati pass is the mountain pass connect the parvati valley with Pin valley of Spiti. It is located at an altitude of 17,500 ft."
 
@@ -587,7 +573,6 @@ sar-pass:
     groupSize: "10"
     popular: "Y"
     price: "9000"
-    bookLink: "https://www.instamojo.com/thetrippyfrog/sar-pass-trek-f6143/"
 
     description: "Sar pass is one of the most popular trek in parvati valley at altitude of 13,845 Ft. The trek start from the magic valley kasol which is favourite spot for backpackers around the world."
 

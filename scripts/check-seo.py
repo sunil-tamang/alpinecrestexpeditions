@@ -44,7 +44,7 @@ for url in urls:
  assert p.is_file() or (p/'index.html').is_file() or Path(str(p)+'.html').is_file(),url
  assert url not in noindex,('Noindex URL in sitemap',url)
  assert '/peak-climbing/' not in url,url
-assert 'https://atlasalpineexpedition.com/sitemap.xml' in (root/'robots.txt').read_text()
+assert 'https://alpinecrestexpeditions.com/sitemap.xml' in (root/'robots.txt').read_text()
 r={'pages':pages,'sitemap_urls':len(urls),'noindex_pages':sorted(noindex),'metadata_errors':errors,'schema_errors':schemas}
 assert not errors,errors
 assert not schemas,schemas

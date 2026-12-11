@@ -73,13 +73,7 @@ layout: compress
     {% endif %}
 
 
-<!-- {% if page.contains_ads %}
 
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9732857020850411"
-
-        crossorigin="anonymous"></script>
-
-    {% endif %} -->
 
 
 <!-- Google tag (gtag.js) -->
@@ -94,7 +88,7 @@ layout: compress
 
 <header class="atlas-header" id="header">
   <div class="atlas-nav-bar">
-    <a class="atlas-wordmark" href="{{ '/' | relative_url }}" aria-label="Atlas Alpine Expedition home"><img src="{{ '/assets/css/images/logo.webp' | relative_url }}" alt="Atlas Alpine Expedition" width="901" height="901"></a>
+    <a class="atlas-wordmark" href="{{ '/' | relative_url }}" aria-label="Alpine Crest Expeditions home"><img src="{{ '/assets/css/images/logo.webp' | relative_url }}" alt="Alpine Crest Expeditions" width="901" height="901"></a>
     <button class="atlas-mobile-toggle" aria-expanded="false" aria-controls="atlas-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
     <nav class="atlas-navigation" id="atlas-navigation" aria-label="Main navigation">
       <button class="atlas-menu-toggle" href="{% link about.html %}" aria-expanded="false" aria-controls="atlas-about">About</button>
@@ -103,7 +97,7 @@ layout: compress
 
       <button class="atlas-menu-toggle" aria-expanded="false" aria-controls="atlas-resources">Resources</button>
       <button class="atlas-menu-toggle" href="{% link contact.html %}" aria-expanded="false" aria-controls="atlas-contact">Contact</button>
-      <a class="atlas-whatsapp" href="https://wa.me/9779860846654" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i>Chat on WhatsApp</a></nav></div>
+      {% if site.whatsapp %}<a class="atlas-whatsapp" href="{{ site.whatsapp | escape }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i>Chat on WhatsApp</a>{% endif %}</nav></div>
 <section class="atlas-mega" id="atlas-trekking" aria-label="Explore trekking" hidden>
  <div class="atlas-mega-inner">
   
@@ -163,7 +157,7 @@ layout: compress
     {% else %}
       <main class="site-content" id="main-content">
         <header class="site-intro">
-          <div><p class="site-eyebrow">ATLAS ALPINE EXPEDITION · NEPAL</p><h1>{{ page.alt | default: page.title | default: site.title | escape }}</h1></div>
+          <div><p class="site-eyebrow">ALPINE CREST EXPEDITIONS · NEPAL</p><h1>{{ page.alt | default: page.title | default: site.title | escape }}</h1></div>
           {% if page.description %}<p class="site-intro-description">{{ page.description | strip_html | truncate: 210 }}</p>{% endif %}
         </header>
         <div class="site-page-content">{{ content }}</div>
@@ -270,32 +264,10 @@ if(navigator.userAgent.match(/MSIE 10/i) || navigator.userAgent.match(/Trident\/
 
 {% endif %}
 
-<!--Shopping Cart-->
 
 
-<!-- <script defer src="{{ 'assets/js/cart.js' | absolute_url }}"></script> -->
-
-{% if page.productScript %}
-
-<script>
-
-    $(document).ready(function(){
-
-        {{ page.productScript }}
-
-    });
-
-</script>
-
-{% endif %}
-
-<!--End Shopping Cart-->
 
 
-<!--Start of Tawk.to Script-->
-
-
-<!--End of Tawk.to Script-->
 
 
 </body>
