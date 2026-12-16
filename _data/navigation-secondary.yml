@@ -43,6 +43,7 @@ contact:
       links:
         - {label: Contact Our Team, url: /contact/}
         - {label: Send an Enquiry, url: /enquiry/}
+        - {label: Request a Booking, url: /booking/}
     - label: Expeditions
       links:
         - {label: Plan Your Expedition, url: /enquiry/}

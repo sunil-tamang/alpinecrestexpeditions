@@ -7,6 +7,14 @@
  const fallbackGroup = { 'rock-climbing':'rock-data', 'rafting':'rafting-data', 'bike-tours':'bike-data' }[params.get('trip_kind')];
  const tour = tours.find(item => item.slug === slug || (slug === 'dhaulagiri-circuit' && item.slug === 'dhaulagiri-circuit-trek')) || (fallbackGroup && params.get('trip_name') ? { title:params.get('trip_name'), group:fallbackGroup, image:document.getElementById('sidebar-tour-image').src, days:'', url:'' } : null);
  const mountain = params.get('mountain');
+ const bookingLink = document.getElementById('enquiry-booking-link');
+ if (bookingLink && (tour || mountain)) {
+  const bookingUrl = new URL(bookingLink.href);
+  for (const key of ['tour_slug', 'trip_name', 'trip_kind', 'mountain']) {
+   if (params.has(key)) bookingUrl.searchParams.set(key, params.get(key));
+  }
+  bookingLink.href = bookingUrl.href;
+ }
  const categories = { 'trek-data':'Trekking', 'peak-data':'Peak climbing', '7000m-data':'Expedition', '8000m-data':'Expedition', 'bike-data':'Mountain biking', 'rock-data':'Rock climbing', 'rafting-data':'Rafting' };
  const field = document.getElementById('id_tour_name');
  const image = document.getElementById('sidebar-tour-image');
@@ -20,7 +28,9 @@
   document.getElementById('enquiry-tour-field').hidden = true;
  }
  document.getElementById('sidebar-tour-name').textContent = name;
- document.getElementById('enquiry-heading').textContent = tour?.group === 'trek-data' ? 'Let’s plan your trek.' : (!tour || ['peak-data','7000m-data','8000m-data'].includes(tour.group) || tour.group === 'rock-data') ? 'Let’s plan your climb.' : 'Let’s plan your journey.';
+ if (bookingLink) {
+  document.getElementById('enquiry-heading').textContent = tour?.group === 'trek-data' ? 'Let’s plan your trek.' : (!tour || ['peak-data','7000m-data','8000m-data'].includes(tour.group) || tour.group === 'rock-data') ? 'Let’s plan your climb.' : 'Let’s plan your journey.';
+ }
  if (tour) {
   image.src = tour.image;
   image.alt = name;
@@ -34,6 +44,6 @@
  } else {
   document.getElementById('enquiry-trip-category').textContent = 'Expedition';
   const remarks = document.getElementById('id_user_remarks');
-  if (remarks) remarks.value = 'I would like to enquire about an expedition to ' + mountain + '.';
+  if (remarks && bookingLink) remarks.value = 'I would like to enquire about an expedition to ' + mountain + '.';
  }
 })();

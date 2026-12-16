@@ -1,0 +1,3 @@
+<input type="hidden" name="_subject" value="{{ include.subject | append: ' | ' | append: site.name | escape }}">
+<input type="hidden" name="_next" value="{{ '/thanks/' | absolute_url | escape }}">
+<input type="hidden" name="_url" value="{{ page.url | absolute_url | escape }}">

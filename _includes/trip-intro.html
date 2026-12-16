@@ -41,12 +41,16 @@
                 <li>{{ td_stay }}</li>
             {% endif %}
         </ul>
+        {% capture trip_request_query %}tour_slug={{ td_tour_slug | url_encode }}&amp;trip_name={{ page.alt | default: page.title | url_encode }}&amp;trip_kind={{ include.kind | url_encode }}{% endcapture %}
         <div class="trip-intro-actions">
             <a
                 class="trip-primary-action"
-                href="{{ '/enquiry/' | relative_url }}?tour_slug={{ td_tour_slug | url_encode }}&amp;trip_name={{ page.alt | default: page.title | url_encode }}&amp;trip_kind={{ include.kind | url_encode }}">Enquire about this
+                href="{% link enquiry.html %}?{{ trip_request_query }}">Enquire about this
                 {% if include.kind == 'trekking' %}trek{% elsif include.kind == 'expeditions' %}climb{% else %}trip{% endif %}
             </a>
+            {% if site.form_endpoint %}
+                <a class="trip-download" href="{% link booking.html %}?{{ trip_request_query }}">Request a booking</a>
+            {% endif %}
             {% assign td_download_path = td_trip.download | replace: '//assets/', '/assets/' %}{% assign td_download = site.static_files | where: 'path', td_download_path | first %}{% if td_download %}
                 <a
                     class="trip-download"

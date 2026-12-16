@@ -1,49 +1,9 @@
 ---
 no-index: true
 sitemap: false
-layout: default
+layout: trip-request
 title: Plan your journey
 permalink: /enquiry/
 page_class: page-enquiry
 custom_css: inquiry.css
 ---
-<div class="enquiry-editorial">
- <nav class="enquiry-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><a id="enquiry-trip-breadcrumb" hidden></a><span id="enquiry-trip-divider" aria-hidden="true" hidden>/</span><span aria-current="page">Enquiry</span></nav>
- <header class="enquiry-heading"><h1 id="enquiry-heading">Let’s plan your journey.</h1><p>Tell us when you’d like to go and who’s coming.</p></header>
- <div class="enquiry-layout">
-  <aside class="enquiry-trip" aria-label="Your trip">
-   <figure class="enquiry-trip-photo"><img id="sidebar-tour-image" src="{{ '/assets/css/images/bg/peakbg.webp' | relative_url }}" alt="Himalayan mountains and a high-altitude camp" width="1000" height="1300"><figcaption><p>YOUR TRIP</p><h2 id="sidebar-tour-name">Your Himalayan journey</h2></figcaption></figure>
-   <div class="enquiry-trip-meta"><span id="enquiry-trip-duration" hidden></span><span id="enquiry-trip-category">Nepal</span><a id="enquiry-trip-link" href="{% link _activities/peak-climbing.html %}">Explore journeys</a></div>
-  </aside>
-  {% if site.form_endpoint %}<form class="enquiry-form" action="{{ site.form_endpoint | escape }}" method="POST" name="contact_form">
-   <fieldset><legend>01 / About you</legend><div class="enquiry-fields">
-    <div><label for="id_full_name">Full name</label><input id="id_full_name" name="full_name" type="text" placeholder="Your full name" autocomplete="name" required></div>
-    <div><label for="id_email">Email address</label><input id="id_email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
-    <div><label for="id_country">Country / region</label><input id="id_country" name="country" type="text" placeholder="e.g. Nepal, United Kingdom, Australia" autocomplete="country-name" required></div>
-    <div><label for="id_phone">Phone / WhatsApp (optional)</label><input id="id_phone" name="phone" type="tel" placeholder="e.g. +977 98XXXXXXXX" autocomplete="tel"></div>
-   </div></fieldset>
-   <fieldset><legend>02 / Your plans</legend><div class="enquiry-fields">
-    <div class="enquiry-field-wide" id="enquiry-tour-field"><label for="id_tour_name">Trip or mountain</label><input id="id_tour_name" name="tour_name" type="text" placeholder="Where would you like to go?" required></div>
-    <div><label for="id_month">Preferred month</label><select id="id_month" name="preferred_month" required><option value="">Select a month</option>{% assign months = 'January,February,March,April,May,June,July,August,September,October,November,December' | split: ',' %}{% for month in months %}<option>{{ month }}</option>{% endfor %}<option>Flexible / not sure yet</option></select></div>
-    <div><label for="id_group_size">Group size</label><select id="id_group_size" name="group_size" required><option value="">Select group size</option><option value="1">Solo traveller</option><option value="2">2 people</option><option value="3-4">3–4 people</option><option value="5-8">5–8 people</option><option value="9+">9+ people</option><option>Not sure yet</option></select></div>
-    <div class="enquiry-field-wide"><label for="id_user_remarks">Anything you’d like us to know?</label><textarea id="id_user_remarks" name="user_remarks" rows="5" placeholder="Your experience, questions or plans…"></textarea></div>
-   </div></fieldset>
-   <input type="hidden" name="_next" value="{{ '/thanks/' | absolute_url }}"><input type="hidden" name="_captcha" value="false">
-   <p class="enquiry-reassurance">This is an enquiry. No payment is required.</p>
-   <button class="enquiry-submit" type="submit">Send enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
-   {% if site.whatsapp %}<p class="enquiry-whatsapp">Prefer to talk? <a href="{{ site.whatsapp | escape }}">Chat on WhatsApp</a></p>{% endif %}
-  </form>{% else %}{% include enquiry-contact.html %}{% endif %}
- </div>
- <div class="enquiry-signoff"><span>Alpine Crest Expeditions</span><span>Nepal</span></div>
-</div>
-<script id="enquiry-tour-data" type="application/json">[
-{% assign enquiry_groups = 'trek-data,peak-data,7000m-data,8000m-data,bike-data,rock-data,rafting-data' | split: ',' %}
-{% assign enquiry_first = true %}
-{% for group in enquiry_groups %}{% for entry in site.data[group] %}{% unless enquiry_first %},{% endunless %}{% assign enquiry_first = false %}
-{% assign tour = entry[1] %}{% assign tour_slug = entry[0] %}{% assign tour_url = '' %}
-{% for doc in site.documents %}{% if doc.title-slug == tour_slug %}{% assign tour_url = doc.url %}{% endif %}{% if tour_slug == 'dhaulagiri-circuit-trek' and doc.title-slug == 'dhaulagiri-circuit' %}{% assign tour_url = doc.url %}{% endif %}{% endfor %}
-{% assign tour_image = tour.photos | default: '/assets/css/images/bg/peakbg.webp' %}
-{"slug":{{ tour_slug | jsonify }},"title":{{ tour.name | jsonify }},"image":{{ tour_image | relative_url | jsonify }},"days":{{ tour.days | default: '' | jsonify }},"url":{{ tour_url | relative_url | jsonify }},"group":{{ group | jsonify }}}
-{% endfor %}{% endfor %}]
-</script>
-<script src="{{ '/assets/js/enquiry.js' | relative_url }}" defer></script>
