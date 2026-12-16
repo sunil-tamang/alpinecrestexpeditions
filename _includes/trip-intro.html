@@ -24,7 +24,7 @@
                 <span aria-hidden="true">/</span><span>{{ td_trip.region }}
                     region</span>{% endif %}
         </nav>
-        <p class="trip-location">NEPAL{% if td_trip.region %}
+        <p class="trip-location">{{ td_trip.country | default: "Nepal" | upcase | escape }}{% if td_trip.region %}
                 ·
                 {{ td_trip.region | upcase }}
             {% endif %}
@@ -32,6 +32,7 @@
         <h1>{{ page.alt | default: td_trip.name | default: page.title }}</h1>
         <p class="trip-intro-description">{{ td_trip.excerpt | default: td_trip.description | default: page.description | strip_html | truncate: 190 }}</p>
         <ul class="trip-intro-facts">
+            {% if include.expedition %}<li>{{ td_trip.altitude | split: '/' | first | strip | escape }}</li>{% endif %}
             {% if td_trip.days %}
                 <li>{{ td_trip.days }}
                     days</li>
@@ -63,7 +64,7 @@
         id="trip-main-image"
         {% if td_gallery.size > 0 %}role="button" tabindex="0" aria-haspopup="dialog" aria-controls="trip-gallery-dialog" aria-label="Open all photos of {{ page.alt | escape }}"{% endif %}
         src="{{ td_image | relative_url }}"
-        alt="{{ page.alt | escape }}"
+        alt="{% if include.expedition and td_image contains 'bg/peakbg.webp' %}Himalayan expedition terrain{% else %}{{ page.alt | escape }}{% endif %}"
         width="1200"
         height="750"
         fetchpriority="high">
@@ -106,8 +107,8 @@
 </div>
 <nav class="trip-reference-tabs" aria-label="Trip sections">
     <a href="#trip-overview" data-trip-tab="overview">Overview</a>
-    {% unless include.overview_only %}<a href="#trip-itinerary" data-trip-tab="itinerary">Day by day</a>
-    <a href="#trip-map" data-trip-tab="map">Route map</a>
-    <a href="#trip-inclusions" data-trip-tab="inclusions">What’s included</a>
-    <a href="#trip-faq" data-trip-tab="faq">FAQs</a>{% endunless %}
+    <a href="#trip-itinerary" data-trip-tab="itinerary">{% if include.expedition %}Itinerary{% else %}Day by day{% endif %}</a>
+    {% unless include.expedition %}<a href="#trip-map" data-trip-tab="map">Route map</a>{% endunless %}
+    <a href="#trip-inclusions" data-trip-tab="inclusions">{% if include.expedition %}Booking details{% else %}What’s included{% endif %}</a>
+    <a href="#trip-faq" data-trip-tab="faq">FAQs</a>
 </nav>

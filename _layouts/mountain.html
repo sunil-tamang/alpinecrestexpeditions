@@ -2,9 +2,65 @@
 layout: default
 ---
 {% assign mountain = site.data[page.data_source][page.title-slug] %}
-<div class="trip-detail trip-reference mountain-detail">
- {% include trip-intro.html trip=mountain kind="expeditions" overview_only=true %}
- <div class="two-col-layout"><div class="content__left"><div class="material"><section class="trek--section" id="trip-overview"><h2 class="content__sub-title">{{ mountain.name | escape }}</h2>{% for item in mountain.overview %}<p>{{ item.content }}</p>{% endfor %}<p>Contact our team for the current itinerary, dates, equipment requirements and availability.</p></section></div></div></div>
- <div class="trip-availability"><div><h2>Plan your expedition.</h2><p>Tell us about your experience and preferred dates.</p></div><a href="{{ '/enquiry/' | relative_url }}?tour_slug={{ page.title-slug | url_encode }}">Enquire about this expedition</a></div>
+{% if page.data_source == '7000m-data' %}
+ {% assign gear_file = '/assets/docs/7000m_Checklist.pdf' %}
+ {% assign altitude_band = '7,000 m' %}
+{% else %}
+ {% assign gear_file = '/assets/docs/8000m_Checklist.pdf' %}
+ {% assign altitude_band = '8,000 m' %}
+{% endif %}
+<div class="trip-detail trip-reference mountain-detail" data-default-trip-tab="overview">
+ {% include trip-intro.html trip=mountain kind="expeditions" expedition=true %}
+ <div class="two-col-layout">
+  <div class="content__left">
+   <div class="material">
+    <section class="trek--section" id="trip-overview">
+     <h2 class="content__sub-title">Expedition overview</h2>
+     {% for item in mountain.overview %}<p>{{ item.content | escape }}</p>{% endfor %}
+     <h3>Expedition highlights</h3>
+     <ul>{% for item in mountain.highlights %}<li>{{ item.content | escape }}</li>{% endfor %}</ul>
+     <h3>Route and experience</h3>
+     <p>{{ mountain.route | escape }}. {{ mountain.skill | escape }}.</p>
+     <p><a href="https://www.himalayandatabase.com/downloads/HD%20Peak%20List.pdf">Elevation reference from The Himalayan Database (PDF)</a>{% if mountain.route_reference %} · <a href="{{ mountain.route_reference | escape }}">Route reference</a>{% endif %}</p>
+    </section>
+    {% include trip-day-viewer.html trip=mountain grouped=true %}
+    <section class="trek--section" id="trip-inclusions">
+     <h2 class="content__sub-title">What to confirm before booking</h2>
+     <p>Ask for a written quote for your departure. Review which services are included and what you will arrange or pay for separately.</p>
+     <ul>
+      <li><strong>Approach and camp logistics.</strong> Transfers, lodging, meals, freight, porters and base-camp or high-camp support.</li>
+      <li><strong>Permits and climbing support.</strong> Permit fees, guide and client ratios, team equipment, supplemental oxygen and equipment rental.</li>
+      <li><strong>Personal costs and contingency.</strong> International travel, visas, insurance, evacuation costs, extra nights and changes due to weather or access.</li>
+     </ul>
+     <h3>Equipment and preparation</h3>
+     <p><a href="{{ gear_file | relative_url }}" download>Download the {{ altitude_band }} expedition gear checklist (PDF)</a>. Confirm which items you need to bring and which are available through the expedition team.</p>
+    </section>
+    <section class="trek--section" id="trip-faq">
+     <h2 class="content__sub-title">Expedition FAQs</h2>
+     <details><summary>{{ mountain.planning_question | escape }}</summary><p>{{ mountain.planning_answer | escape }}</p></details>
+     <details><summary>How much experience should I have?</summary><p>{{ mountain.skill | escape }}. Share recent climbs, maximum altitude and experience on comparable terrain so the team can assess whether the trip is a fit.</p></details>
+     <details><summary>Are dates, prices and summit attempts confirmed?</summary><p>The itinerary is a planning outline. The team confirms dates, access, prices and services for each departure. Conditions and acclimatization determine whether a summit attempt is possible.</p></details>
+     <details><summary>What insurance and medical preparation should I discuss?</summary><p>Check that your policy covers technical mountaineering at the listed summit altitude and emergency medical evacuation. Discuss the itinerary with a travel-medicine clinician who understands high-altitude travel. <a href="https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes">CDC high-altitude travel guidance</a></p></details>
+    </section>
+   </div>
+  </div>
+  <aside class="content__right">
+   <div class="floater">
+    <h2 class="trip-sidebar-title">Expedition at a glance</h2>
+    <dl class="trip-day-facts">
+     <div><dt>Summit elevation</dt><dd>{{ mountain.altitude | escape }}</dd></div>
+     <div><dt>Approach</dt><dd>{{ mountain.region | escape }}, {{ mountain.country | escape }}</dd></div>
+     {% if mountain.duration or mountain.days %}<div><dt>Indicative duration</dt><dd>{% if mountain.duration %}{{ mountain.duration | escape }}{% else %}{{ mountain.days | escape }} days{% endif %}</dd></div>{% endif %}
+     {% if mountain.season %}<div><dt>Typical climbing season</dt><dd>{{ mountain.season | escape }}</dd></div>{% endif %}
+     <div><dt>Accommodation</dt><dd>{{ mountain.accommodation | escape }}</dd></div>
+     <div><dt>Dates and pricing</dt><dd>On enquiry</dd></div>
+    </dl>
+   </div>
+  </aside>
+ </div>
+ <div class="trip-availability">
+  <div><h2>Plan your expedition.</h2><p>Tell us about your climbing experience and preferred dates.</p></div>
+  <a href="{% link enquiry.html %}?tour_slug={{ page.title-slug | url_encode }}">Enquire about this expedition</a>
+ </div>
 </div>
 <script src="{{ '/assets/js/trip-detail.js' | relative_url }}" defer></script>

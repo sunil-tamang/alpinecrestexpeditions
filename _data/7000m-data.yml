@@ -1,41 +1,125 @@
-# Mountain records use the same keyed structure as peak-data.yml.
-# Detailed itineraries, dates and prices are confirmed on enquiry.
+# Elevations follow The Himalayan Database. Itineraries are indicative.
 himlung-himal:
-  name: "Himlung Himal Expedition"
-  altitude: "7,000m+"
-  region: "Manaslu"
-  country: "Nepal"
-  filter_region: "Manaslu"
-  photos: "assets/css/images/bg/peakbg.webp"
-  excerpt: "Explore Himlung Himal with our Nepal-based expedition team."
-  description: "Plan a guided Himlung Himal expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
+  name: Himlung Himal Expedition
+  altitude: "7,126m"
+  region: Nar Phu, Manang
+  country: Nepal
+  filter_region: Annapurna
+  photos: assets/css/images/bg/peakbg.webp
+  excerpt: A remote approach through Nepal’s Nar Phu Valley to a glaciated summit in the Peri Himal.
+  description: Explore the Himlung Himal expedition route through Koto, Meta and Phu, with staged acclimatization and a flexible climbing window.
+  route: Nar Phu Valley approach via Phu
+  season: Spring and autumn
+  duration: About one month, depending on access and conditions
+  route_reference: https://www.tourismdepartment.gov.np/files/publication_files/324.pdf
+  accommodation: Hotels, lodges where available, and expedition camps
+  skill: Previous high-altitude expeditions and experience travelling on glaciated terrain
   enquiry_only: true
   overview:
-    - content: "Plan a guided Himlung Himal expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
+    - content: Himlung Himal rises to 7,126 metres above the Nar Phu Valley in Manang. The approach leaves the main Annapurna Circuit corridor at Koto and heads into the Phu Khola valley through Meta and Kyang.
+    - content: Beyond Phu, the trek leads to expedition base camp. The climbing phase involves snow and glacier travel, high-camp rotations and enough reserve time to wait for suitable conditions.
+  highlights:
+    - content: Leave the main Annapurna Circuit trail at Koto for the Nar Phu Valley.
+    - content: Approach through Meta, Kyang and Phu, with time to adjust before reaching base camp.
+    - content: Plan a staged climb with time between high-camp rotations.
+  itinerary:
+    - title: Arrive and prepare in Kathmandu
+      content: Review climbing experience, personal equipment, permits and the approach plan with the expedition team.
+    - title: Travel to Koto
+      content: Follow the Marsyangdi corridor through Besisahar toward Koto. The road schedule depends on conditions.
+    - title: Trek into Nar Phu
+      content: Leave the main valley at Koto and follow the route through Meta and Kyang toward Phu.
+    - title: Acclimatize near Phu
+      content: Set aside time in the upper valley before the move to base camp.
+    - title: Establish base camp
+      content: Review the route, camp logistics and expedition communications before the climbing rotations.
+    - title: Complete high-camp rotations
+      content: Work through the planned rotations with time to recover at base camp. The climbing team adjusts the schedule to mountain conditions.
+    - title: Allow a summit and descent window
+      content: The leader assesses whether to attempt the summit. The schedule reserves time for descent and clearing the camps.
+    - title: Return through Nar Phu
+      content: Retrace the approach through Phu and Meta to Koto, then return to Kathmandu.
+  planning_question: How does the team reach base camp?
+  planning_answer: The proposed approach is via Koto, Meta and Phu in Manang. Confirm the road transfer, approach permits, lodging and camp logistics before departure.
 
 baruntse:
-  name: "Baruntse Expedition"
-  altitude: "7,000m+"
-  region: "Khumbu"
-  country: "Nepal"
-  filter_region: "Everest Regions"
-  photos: "assets/css/images/bg/peakbg.webp"
-  excerpt: "Explore Baruntse with our Nepal-based expedition team."
-  description: "Plan a guided Baruntse expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
+  name: Baruntse Expedition
+  altitude: "7,152m"
+  region: Khumbu
+  country: Nepal
+  filter_region: Everest Regions
+  photos: assets/css/images/bg/peakbg.webp
+  excerpt: A remote expedition between the Hunku and Barun glacier basins, with a proposed Southeast Ridge ascent.
+  description: Explore Baruntse’s proposed Southeast Ridge expedition from the Hinku and Hongu valleys, with high-camp rotations and a flexible summit window.
+  route: Hinku and Hongu approach, Southeast Ridge
+  season: Spring and autumn
+  duration: Around four to five weeks, depending on the approach and exit
+  accommodation: Hotels, lodges where available, and expedition camps
+  skill: Prior high-altitude climbing, glacier travel and experience on exposed snow or ice
   enquiry_only: true
   overview:
-    - content: "Plan a guided Baruntse expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
+    - content: Baruntse lies in eastern Nepal between the Hunku and Barun glacier basins. The approach described here uses the Hinku and Hongu valleys, with the Southeast Ridge as the climbing objective.
+    - content: Remote staging, glaciated terrain and an exposed upper ridge make the approach and descent major parts of the expedition. The final camp locations and return route depend on conditions.
+  highlights:
+    - content: Approach through the Hinku and Hongu valleys.
+    - content: Establish a remote base camp below the Southeast Ridge.
+    - content: Allow time for high-camp rotations, an ascent decision and a staged descent.
+  itinerary:
+    - title: Arrive and prepare in Kathmandu
+      content: Review the approach options, team logistics, equipment and contingency days.
+    - title: Travel to the trailhead
+      content: Transfer toward the Hinku Valley. Confirm flights and ground transfers for the chosen departure.
+    - title: Trek through the Hinku Valley
+      content: Follow the approach corridor toward the upper valley, with time to acclimatize before moving toward the Hongu basin.
+    - title: Cross into the Hongu basin
+      content: Continue to the Baruntse base-camp area using the approach agreed with the expedition leader.
+    - title: Prepare and rotate through high camps
+      content: Review the condition of the route and stage the climbing phase above base camp.
+    - title: Allow a Southeast Ridge summit window
+      content: The expedition leader assesses the exposed upper route and available weather window. The schedule includes reserve time and descent.
+    - title: Descend and return to Kathmandu
+      content: Clear the camps and follow the pre-agreed return route. The exact exit depends on access and mountain conditions.
+  planning_question: Is Mera Peak included in the approach?
+  planning_answer: This Baruntse outline assumes no additional summit. Ask the team about the approach and exit plan if you want to combine objectives.
+  route_reference: https://himalayan-database.climbing-history.org/peak/BARU/route/SE%20Ridge
 
 pumori:
-  name: "Pumori Expedition"
-  altitude: "7,000m+"
-  region: "Khumbu"
-  country: "Nepal"
-  filter_region: "Everest Regions"
-  photos: "assets/css/images/bg/peakbg.webp"
-  excerpt: "Explore Pumori with our Nepal-based expedition team."
-  description: "Plan a guided Pumori expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
+  name: Pumori Expedition
+  altitude: "7,138m"
+  region: Khumbu
+  country: Nepal
+  filter_region: Everest Regions
+  photos: assets/css/images/bg/peakbg.webp
+  excerpt: A technical Khumbu expedition above the Everest approach, with a proposed southeast-side climb.
+  description: Explore the Pumori expedition approach through Namche and the upper Khumbu, followed by a technical southeast-side ascent when conditions allow.
+  route: Khumbu approach, southeast side and East Ridge
+  season: Spring and autumn
+  duration: On enquiry, based on the approach and climbing window
+  route_reference: https://publications.americanalpineclub.org/articles/12199524205/Asia-Nepal-Pumori-Post-Monsoon-Ascent-and-Attempts
+  accommodation: Hotels, trekking lodges and expedition camps
+  skill: Prior technical alpine climbing on steep snow and ice at high altitude
   enquiry_only: true
   overview:
-    - content: "Plan a guided Pumori expedition with Alpine Crest Expeditions. Contact our team to discuss the route, preparation and expedition arrangements."
-
+    - content: Pumori rises above the upper Khumbu near the Nepal–China border. The approach follows the Everest trekking corridor through Namche toward Lobuche and the upper valley.
+    - content: The proposed line climbs the southeast side and continues toward the East Ridge. It is a technical high-altitude climb with steep terrain and exposure. A familiar trekking approach does not reduce the climbing demands above base camp.
+  highlights:
+    - content: Follow the Khumbu corridor through Namche to the upper valley.
+    - content: Approach a separate Pumori base camp above the trekking corridor.
+    - content: Plan technical high-camp rotations and a flexible summit window.
+  itinerary:
+    - title: Arrive and prepare in Kathmandu
+      content: Discuss previous climbs, check technical equipment and confirm the approach and weather contingency plans.
+    - title: Travel to Lukla and trek to Namche
+      content: Begin the Khumbu approach through the Dudh Koshi valley, subject to local flight operations.
+    - title: Acclimatize and continue up the Khumbu
+      content: Allow time around Namche and continue through the upper valley toward Lobuche.
+    - title: Establish Pumori Base Camp
+      content: Leave the main trekking corridor and review the climbing route and logistics with the expedition team.
+    - title: Complete technical rotations
+      content: Stage the climbing phase above base camp with time for acclimatization and recovery. Conditions determine camp placement and timing.
+    - title: Allow a summit and descent window
+      content: Assess the southeast-side route with the expedition leader and reserve time for descent and clearing camps.
+    - title: Return to Lukla and Kathmandu
+      content: Descend through the Khumbu and keep contingency time for weather-dependent flights.
+  planning_question: Is Pumori an extension of the Everest Base Camp trek?
+  planning_answer: The approach uses part of the same trekking corridor. The Pumori expedition then leaves the trail for a technical climb from its own base camp.

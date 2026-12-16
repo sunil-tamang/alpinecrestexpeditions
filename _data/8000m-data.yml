@@ -1,4 +1,4 @@
-# 8000m-data.yml — SAMPLE CONTENT FOR ALPINE CREST EXPEDITIONS
+# Alpine Crest Expeditions — indicative itineraries
 # Eight internationally recognized 8000m peaks in Nepal / on its borders.
 # Cho Oyu is classified as China because this listing assumes the usual Tibet-side route.
 # All itineraries are illustrative planning outlines, not confirmed departures.
@@ -54,6 +54,9 @@ everest:
       and team health govern progress.
   - content: The itinerary is a sample outline. Route support, oxygen arrangements, final dates and expedition
       services are confirmed directly with our team.
+  route: "Khumbu approach, South Col and Southeast Ridge"
+  planning_question: "How does this expedition differ from Everest Base Camp trekking?"
+  planning_answer: "The approach overlaps with the trek. The expedition continues above base camp through the Icefall and high camps toward the South Col."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Airport reception, hotel transfer and introduction to the expedition team.
@@ -143,6 +146,9 @@ lhotse:
       Lhotse Couloir. Snow, ice, mixed terrain and extreme altitude make route conditions and weather decisive.
   - content: The sample plan allows time for progressive acclimatization and a flexible summit window; the
       final expedition schedule is confirmed on enquiry.
+  route: "Khumbu approach, Lhotse Face and Lhotse Couloir"
+  planning_question: "Where does the route separate from Everest?"
+  planning_answer: "Both objectives share the lower route through the Western Cwm. The Lhotse line leaves the Everest route high on the Lhotse Face and continues toward the summit couloir."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Meet the team and transfer to the expedition hotel.
@@ -232,6 +238,9 @@ makalu:
       before the technical climbing begins. The precise high-camp plan varies with seasonal conditions.
   - content: The sample itinerary is a planning framework. The climbing window, approach logistics and team
       arrangements must be confirmed before booking.
+  route: "Barun Valley approach, northwest-side route"
+  planning_question: "What should I allow for the Barun Valley approach?"
+  planning_answer: "The approach crosses remote terrain and high passes before the climbing phase. Discuss transport, loads and reserve days with the team before finalizing flights."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Hotel transfer and first meeting with expedition staff.
@@ -325,6 +334,9 @@ manaslu:
       and weather days are essential parts of the plan, not optional extras.
   - content: The outline below is indicative; route conditions, road access, permits and support services are
       established for each departure.
+  route: "Budhi Gandaki approach via Sama Gaun, northeast-side route"
+  planning_question: "Where does the climbing phase start?"
+  planning_answer: "The approach reaches Sama Gaun before continuing to Manaslu Base Camp. The departure plan sets aside time for acclimatization and high-camp rotations."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Meet the team and check into the hotel.
@@ -411,6 +423,9 @@ cho-oyu:
       route is not a direct substitute for the Tibetan normal route.
   - content: The example below assumes lawful Tibetan access. Availability, routing, transfer arrangements
       and the expedition schedule must be verified before a booking is offered.
+  route: "Tibet approach, northwest-side route"
+  planning_question: "Can I book a confirmed departure for Cho Oyu?"
+  planning_answer: "Request an availability review first. This itinerary depends on lawful Tibet-side access, permit approval and transport arrangements. Confirm these before committing to any travel."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Meet the expedition team and review the proposed programme.
@@ -492,6 +507,9 @@ dhaulagiri:
       and ice.
   - content: This outline is adaptable, and may change with seasonal access, weather and the expedition leader’s
       decisions.
+  route: "Myagdi Valley approach, northeast-side route"
+  planning_question: "Is Italian Base Camp the climbing base?"
+  planning_answer: "It is an approach stop on this outline. The climbing phase begins from the expedition’s main base camp farther up the route."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Airport transfer and introduction to the expedition.
@@ -575,6 +593,9 @@ annapurna:
       by most hikers in the Annapurna Sanctuary. Access and camp locations vary between operators and seasons.
   - content: This is an illustrative itinerary for an experienced, well-supported climbing team; actual logistics
       and expedition duration need detailed review.
+  route: "Kali Gandaki and Miristi Khola approach, north-side route"
+  planning_question: "Is this the Annapurna Base Camp trekking route?"
+  planning_answer: "The proposed north-side approach uses the Kali Gandaki and Miristi Khola side. The Annapurna Sanctuary trek approaches from the south."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Meet the expedition team and transfer to the hotel.
@@ -650,6 +671,9 @@ kanchenjunga:
       summit push. Sections of steep snow, ice and mixed terrain can be serious at this altitude.
   - content: This itinerary is a sample planning outline. Approach access, camp placements, permits and operational
       dates are agreed for a specific departure.
+  route: "Yalung approach, Southwest Face"
+  planning_question: "Which side of Kanchenjunga does the itinerary approach?"
+  planning_answer: "The outline approaches the Southwest Face from the Yalung side in eastern Nepal. The written departure plan should specify access, transport and reserve days."
   itinerary:
   - title: Day 1 - Arrive in Kathmandu
     content: Transfer to the hotel and meet expedition staff.

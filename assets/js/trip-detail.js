@@ -37,18 +37,19 @@
  const itineraryTab = tabs.find(tab => tab.dataset.tripTab === 'itinerary');
  if (!hasDays && itineraryTab) itineraryTab.hidden = true;
  const initial = tabs.find(tab => tab.hash === location.hash && !tab.hidden);
- selectTab(initial?.dataset.tripTab || (hasDays ? 'itinerary' : 'overview'));
+ selectTab(initial?.dataset.tripTab || (root.dataset.defaultTripTab || (hasDays ? 'itinerary' : 'overview')));
  window.addEventListener('hashchange',() => { const tab = tabs.find(item => item.hash === location.hash);if(tab)selectTab(tab.dataset.tripTab); });
  const days = [...root.querySelectorAll('.trip-day-panel')];
  const buttons = [...root.querySelectorAll('[data-day-select]')];
  buttons.forEach(button => { const label = button.querySelector('span:last-child'); if (label) label.textContent = label.textContent.replace(/^\s*day\s*\d+\s*[-–—:.]?\s*/i,''); });
  days.forEach(panel => { const title = panel.querySelector('h3'); if (title) title.textContent = title.textContent.replace(/^\s*day\s*\d+\s*[-–—:.]?\s*/i,''); });
+ const itineraryUnit = root.querySelector('#trip-itinerary')?.dataset.itineraryUnit || 'Day';
  let day = 0;
  function selectDay(index) {
   day = Math.max(0,Math.min(index,days.length-1));
   days.forEach((panel,i) => { panel.hidden = i !== day; });
   buttons.forEach((button,i) => { if (i === day) button.setAttribute('aria-current','step');else button.removeAttribute('aria-current'); });
-  root.querySelector('.trip-day-count').textContent = `Day ${String(day+1).padStart(2,'0')} of ${days.length}`;
+  root.querySelector('.trip-day-count').textContent = `${itineraryUnit} ${String(day+1).padStart(2,'0')} of ${days.length}`;
   root.querySelector('[data-day-step="-1"]').disabled = day === 0;
   root.querySelector('[data-day-step="1"]').disabled = day === days.length-1;
  }
@@ -58,7 +59,7 @@
   root.querySelectorAll('[data-day-step]').forEach(button => button.addEventListener('click',() => { selectDay(day+Number(button.dataset.dayStep));buttons[day].scrollIntoView({block:'nearest',behavior:'instant'}); }));
   const expand = root.querySelector('.trip-days-expand');
   if (days.length <= 6) expand.hidden = true;
-  expand.addEventListener('click',() => { const expanded = expand.getAttribute('aria-expanded') !== 'true';expand.setAttribute('aria-expanded',String(expanded));root.querySelector('.trip-day-list').classList.toggle('is-expanded',expanded);expand.textContent = expanded ? 'Show fewer days ↑' : `View all ${days.length} days ↓`; });
+  expand.addEventListener('click',() => { const expanded = expand.getAttribute('aria-expanded') !== 'true';expand.setAttribute('aria-expanded',String(expanded));root.querySelector('.trip-day-list').classList.toggle('is-expanded',expanded);expand.textContent = expanded ? `Show fewer ${itineraryUnit.toLowerCase()}s ↑` : `View all ${days.length} ${itineraryUnit.toLowerCase()}s ↓`; });
   selectDay(0);
  }
  const dialog = root.querySelector('.trip-photo-dialog');
