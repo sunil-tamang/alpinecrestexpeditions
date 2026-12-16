@@ -158,6 +158,22 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 			</div>
 
 
+            {% if trek.inclusions %}
+            <section class="trek--section" id="trip-inclusions">
+                <h2 class="content__sub-title">What's included</h2>
+                {% for group in trek.inclusions %}
+                    <h3>{{ group.title | escape }}</h3>
+                    <ul>{% for item in group.items %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+                {% endfor %}
+            </section>
+
+            {% if trek.exclusions %}
+            <section class="trek--section">
+                <h2 class="content__sub-title">What's not included</h2>
+                <ul>{% for item in trek.exclusions %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+            </section>
+            {% endif %}
+            {% else %}
 			<!-- What We Provide -->
 			<div class="trek--section" style="text-align: left;" id="trip-inclusions">
 				<h2 class="content__sub-title" style="padding-bottom: 0;"><i class="fas fa-tasks"></i>&nbsp;What's Included</h2>
@@ -219,12 +235,19 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 			</div>
 
 
+            {% endif %}
+
 			<!-- Frequently Asked Questions -->
 			<div class="trek--section list-light" id="trip-faq" style="text-align: left;">
 				<h2 class="content__sub-title" style="padding-bottom: 0;">
 					<i class="fa fa-question-circle"></i>&nbsp;Frequently Asked Questions
 				</h2>
 
+                {% if trek.faqs %}
+                    {% for faq in trek.faqs %}
+                        <details><summary>{{ faq.question | escape }}</summary><p>{{ faq.answer | escape }}</p></details>
+                    {% endfor %}
+                {% else %}
 				<!-- Itinerary -->
 				<button class="accordion">
 					<p class="content__sub-title_faq">Can I Book on My Own?</p>
@@ -301,6 +324,7 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 				</div>
 				
 			
+                {% endif %}
 			</div>				
 
 
@@ -333,11 +357,11 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 						</p>
 					</div>
 
-					<div class="">
+					{% if trek.distance and trek.distance != "" %}<div class="">
 						<p class="trek-overview">
 							<i class="fa fa-user"></i>&nbsp; <span class="holo">Distance :</span> {{ trek.distance }}
 						</p>
-					</div>
+					</div>{% endif %}
 
 
 					<div class="">
