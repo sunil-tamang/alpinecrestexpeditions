@@ -55,7 +55,7 @@
             {% assign td_download_path = td_trip.download | replace: '//assets/', '/assets/' %}{% assign td_download = site.static_files | where: 'path', td_download_path | first %}{% if td_download %}
                 <a
                     class="trip-download"
-                    href="{{ td_trip.download | replace: '//assets/', '/assets/' | relative_url }}">Download itinerary</a>
+                    href="{{ td_download_path | relative_url | replace: ' ', '%20' }}" download>Download itinerary</a>
             {% endif %}
         </div>
     </div>
