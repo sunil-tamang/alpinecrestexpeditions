@@ -158,25 +158,16 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 			</div>
 
 
-            {% if trek.inclusions %}
-            <section class="trek--section" id="trip-inclusions">
-                <h2 class="content__sub-title">What's included</h2>
-                {% for group in trek.inclusions %}
-                    <h3>{{ group.title | escape }}</h3>
-                    <ul>{% for item in group.items %}<li>{{ item | escape }}</li>{% endfor %}</ul>
-                {% endfor %}
-            </section>
-
-            {% if trek.exclusions %}
-            <section class="trek--section">
-                <h2 class="content__sub-title">What's not included</h2>
-                <ul>{% for item in trek.exclusions %}<li>{{ item | escape }}</li>{% endfor %}</ul>
-            </section>
-            {% endif %}
-            {% else %}
 			<!-- What We Provide -->
 			<div class="trek--section" style="text-align: left;" id="trip-inclusions">
 				<h2 class="content__sub-title" style="padding-bottom: 0;"><i class="fas fa-tasks"></i>&nbsp;What's Included</h2>
+                {% if trek.inclusions %}
+                    {% for group in trek.inclusions %}
+                        {% for item in group.items %}
+                            <p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp;{% if forloop.first %}<strong>{{ group.title | escape }}:</strong> {% endif %}{{ item | escape }}<br /></p>
+                        {% endfor %}
+                    {% endfor %}
+                {% else %}
 				<p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp; ACCOMMODATION IN KATHMANDU : sharing a twin bedroom at the hotel (3 Star category) in Kathmandu on a bed & breakfast basis  	<br /></p>
 				<p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp; AIRPORT PICK-UP & DROP : Airport - Hotel transfer – Airport (Pick Up and Drop).   	<br /></p>
 				<p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp; WELCOME DINNER : One Welcome Dinner in a tourist standard restaurant in Kathmandu with Office’s Staff.   	<br /></p>
@@ -193,12 +184,18 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 				<p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp; MEDICAL KIT : Comprehensive Medical kit.   	<br /></p>
 				<p class="content__list-item"><i class="fas fa-check-circle"></i>&nbsp;&nbsp; Meals on treks only:  Breakfast, Lunch , Dinner.<br /></p>
 		
-			</div>
+			{% endif %}
+            </div>
 
 
 			<!-- What We Don't Provide -->
 			<div class="trek--section" style="text-align: left;">
 				<h2 class="content__sub-title" style="padding-bottom: 0;"><i class="fas fa-times"></i>&nbsp;What's Not Included</h2>
+                {% if trek.inclusions %}
+                    {% for item in trek.exclusions %}
+                        <p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;{{ item | escape }}<br /></p>
+                    {% endfor %}
+                {% else %}
 				<p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;NEPAL VISA FEES : Nepali Visa fee is US$ 60 per person for 30 days (to be applied for 60 days (USD$ 120).<br /></p>
 				<p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;LUNCH & DINNER :  Lunch & dinner during the stay in Kathmandu (also in case of early return from Trekking than the scheduled itinerary). <br /></p>
 				<p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;EXTRA NIGHTS IN KATHMANDU :  Extra nights’ accommodation in Kathmandu. In case of early arrival or late departure, early return from Trekking (due to any reason) than the scheduled itinerary. <br /></p>
@@ -213,7 +210,8 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 				<p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;TIPS : Tips for Guide, porters, and staff. <br /></p>
 				<p class="content__list-item"><i class="fas fa-times-circle"></i>&nbsp;&nbsp;EXTRA : Any other services or activities not mentioned in the itinerary. Any other item not listed in the “Cost Includes” section. <br /></p>
 
-			</div>
+			{% endif %}
+            </div>
 
 
 			<!-- Mandatory Documents -->
@@ -235,19 +233,12 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 			</div>
 
 
-            {% endif %}
-
 			<!-- Frequently Asked Questions -->
 			<div class="trek--section list-light" id="trip-faq" style="text-align: left;">
 				<h2 class="content__sub-title" style="padding-bottom: 0;">
 					<i class="fa fa-question-circle"></i>&nbsp;Frequently Asked Questions
 				</h2>
 
-                {% if trek.faqs %}
-                    {% for faq in trek.faqs %}
-                        <details><summary>{{ faq.question | escape }}</summary><p>{{ faq.answer | escape }}</p></details>
-                    {% endfor %}
-                {% else %}
 				<!-- Itinerary -->
 				<button class="accordion">
 					<p class="content__sub-title_faq">Can I Book on My Own?</p>
@@ -324,7 +315,6 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 				</div>
 				
 			
-                {% endif %}
 			</div>				
 
 
@@ -357,11 +347,11 @@ tags: "Everest Base Camp Trek, Annapurna Circuit Trek, Annapurna Base Camp Trek,
 						</p>
 					</div>
 
-					{% if trek.distance and trek.distance != "" %}<div class="">
+					<div class="">
 						<p class="trek-overview">
 							<i class="fa fa-user"></i>&nbsp; <span class="holo">Distance :</span> {{ trek.distance }}
 						</p>
-					</div>{% endif %}
+					</div>
 
 
 					<div class="">

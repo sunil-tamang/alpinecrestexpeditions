@@ -1488,100 +1488,79 @@ annapurna-base-camp-trek:
     season: "Spring / Autumn"
     region: "Annapurna"
     photos: "assets/css/images/treks/annapurna_base_camp_min.jpg"
-    description: "A 13-day trek from Kathmandu via Pokhara, Ghorepani and Poon Hill. Visit Annapurna Base Camp at 4,130 m and return through Chhomrong and Jhinu Danda."
-    excerpt: "Watch sunrise at Poon Hill, trek to Annapurna Base Camp at 4,130 m, and return through Jhinu Danda on this 13-day journey from Kathmandu."
+    description: "The Annapurna Base Camp Trek classic Himalayan journey that blends rich cultural encounters, diverse landscapes, and breathtaking mountain scenery."
+    excerpt: "The Annapurna Base Camp Trek classic Himalayan journey that blends rich cultural encounters, diverse landscapes, and breathtaking mountain scenery."
     overview:
-    - content: >-
-        This 13-day trip starts and ends in Kathmandu, with flights to and from Pokhara.
-        From Birethanti, the trail climbs through Ulleri and Ghorepani before an early
-        sunrise hike to Poon Hill (3,210 m). On a clear morning the viewpoint looks
-        toward the Annapurna and Dhaulagiri ranges.
-    - content: >-
-        The route continues through Tadapani, Chhomrong and Himalaya to Machhapuchhre
-        Base Camp. An early hike on Day 9 reaches Annapurna Base Camp (4,130 m) in the
-        Annapurna Sanctuary. The group returns the same morning and descends to Deurali
-        for the night.
-    - content: >-
-        The descent continues through Chhomrong to Jhinu Danda, known for its hot
-        springs, before the drive to Pokhara. The trip includes mountain guesthouse
-        stays, hotel nights in Pokhara and Kathmandu, and a farewell dinner.
+    - content: "The Annapurna Base Camp Trek classic Himalayan journey that blends rich cultural encounters, diverse landscapes, and breathtaking mountain scenery."
+    - content: "Nestled at an altitude of 4,130 meters, the Annapurna base camp serves as the gateway to the towering magnificence of Mount Annapurna, the 10th highest peak globally at 8,091 meters."
+    - content: "The ABC Trek is not just a mountain walk. The journey to Annapurna Base Camp feels like flipping through pages of a living storybook."
+    - content: "One moment you're hiking past terraced fields and quiet villages, the next you're deep in rhododendron forests, and before you know it, you're standing at base camp, wrapped in a 360-degree amphitheater of Himalayan peaks. It's dramatic, raw, and honestly unforgettable."
+    - content: "The trek to Annapurna Base Camp begins in Kathmandu, followed by a scenic drive to Pokhara, Nepal's lakeside gateway to the Annapurna region. From there, the trek continues to Birethanti, gradually ascending through traditional Gurung and Magar villages such as Ulleri and Ghorepani."
+    - content: "An early morning hike to Poon Hill (3,210 m) rewards trekkers with one of Nepal's most iconic sunrise views over Annapurna, Dhaulagiri, and Machhapuchhre."
+    - content: "Continuing onward, the trail leads through dense forests and river valleys to Deurali, Tadapani, Chuile, and Sinuwa, as the landscape becomes increasingly rugged and alpine. The highlight of the trek is reaching Annapurna Base Camp (4,130 m)."
+    - content: "Annapurna Sanctuary. boasts awe-inspiring and unique settings, surrounded by majestic peaks such as Annapurna I (8,091 m), Annapurna South (7,219 m), Machhapuchhre (6,993 m), and Hiunchuli (6,441 m)."
+    - content: "Embarking on ABC trek will undoubtedly make you feel like you're embarking on one of the most extraordinary journeys in the world."
+    - content: "The descent follows a different route through Bamboo and Jhinu, where trekkers can relax in natural hot springs, easing tired muscles before returning to Pokhara and Kathmandu."
+    - content: "The beauty of Annapurna Base Camp Trekking is that it's achievable for fit beginners yet still rewarding for seasoned hikers. The altitude is manageable, the tea houses are welcoming, and the scenery constantly evolves. That's why abc trekking has become one of Nepal's most loved routes."
+    - content: "As our 13 days ABC Trek itinerary typically begins and ends in Kathmandu, it can also be tailored as part of the Annapurna Circuit, a longer and more comprehensive trekking experience."
+    - content: "Embarking on the trek to Annapurna Base Camp is a remarkable opportunity to challenge yourself physically, immerse yourself in natural beauty, and explore the diverse cultural tapestry of the region."
+    - content: "With its majestic peaks, unique ecosystems, and cultural encounters, this trek truly offers a once-in-a-lifetime adventure. Discover the wonders of the Annapurna region and create unforgettable memories on the Annapurna Base Camp Trek."
     itinerary:
-    - title: "Arrive in Kathmandu"
-      content: "Arrive at Tribhuvan International Airport and transfer to your hotel in Kathmandu."
-      accommodation: "Kathmandu hotel"
-    - title: "Fly from Kathmandu to Pokhara"
-      content: "Take the domestic flight to Pokhara and spend the night in the lakeside city."
-      accommodation: "Pokhara hotel"
-    - title: "Drive to Birethanti and trek to Ulleri"
-      content: "Take a private vehicle to Birethanti, then start the trek through villages and terraced hillsides to Ulleri."
-      accommodation: "Ulleri guesthouse"
-    - title: "Trek from Ulleri to Ghorepani"
-      content: "Climb through forest to Ghorepani, the starting point for the next morning’s hike to Poon Hill."
-      accommodation: "Ghorepani guesthouse"
-    - title: "Sunrise at Poon Hill and trek to Tadapani"
-      content: "Hike up to Poon Hill (3,210 m) before sunrise. Return to Ghorepani, then continue through rhododendron forest to Tadapani."
-      accommodation: "Tadapani guesthouse"
-    - title: "Trek from Tadapani to Chhomrong"
-      content: "Continue through forest and hillside settlements to Chhomrong, overlooking the Modi Khola valley."
-      accommodation: "Chhomrong guesthouse"
-    - title: "Trek from Chhomrong to Himalaya"
-      content: "Follow the upper valley through Sinuwa and the forested Modi Khola corridor to Himalaya."
-      accommodation: "Himalaya guesthouse"
-    - title: "Trek from Himalaya to Machhapuchhre Base Camp"
-      content: "Continue higher into the Annapurna Sanctuary and spend the night at Machhapuchhre Base Camp."
-      accommodation: "Machhapuchhre Base Camp guesthouse"
-    - title: "Visit Annapurna Base Camp and descend to Deurali"
-      content: "Set out early for Annapurna Base Camp (4,130 m). Return to Machhapuchhre Base Camp, then descend to Deurali for the night."
-      accommodation: "Deurali guesthouse"
-    - title: "Trek from Deurali to Chhomrong"
-      content: "Retrace the Modi Khola trail down through the lower valley and return to Chhomrong."
-      accommodation: "Chhomrong guesthouse"
-    - title: "Trek to Jhinu Danda and drive to Pokhara"
-      content: "Descend to Jhinu Danda, then take a private vehicle back to Pokhara."
-      accommodation: "Pokhara hotel"
-    - title: "Fly from Pokhara to Kathmandu"
-      content: "Return to Kathmandu by domestic flight, transfer to your hotel and join the farewell dinner that evening."
-      accommodation: "Kathmandu hotel"
-    - title: "Transfer to the airport for departure"
-      content: "Transfer to Tribhuvan International Airport for your international flight."
+    - title: "Arrival at Tribhuvan International Airport in Kathmandu and transfer to hotel"
+    - title: "flight from Kathmandu to Pokhara"
+    - title: "Drive to Birethanti and Trek to Ulleri"
+    - title: "Trek to Ghorepani from Ulleri"
+    - title: "Early morning hike up to Poon Hill & back and then, trek to Tadapani"
+    - title: "Trek to Chhommrong from Tadapani"
+    - title: "Trek to Himalaya from Chhommrong"
+    - title: "Trek to Machhapuchhre base Camp from Himalaya"
+    - title: "Early morning hike up Annapurna Base Camp & back and then, trek to Deurali"
+    - title: "Trek to Chhommrong from Deurali"
+    - title: "Trek to jhinu and Drive to Pokhara"
+    - title: "Flight from Pokhara to Kathmandu"
+    - title: "Transfer to the International Airport for your final departure"
     inclusions:
-    - title: Accommodation
+    - title: "Accommodation"
       items:
-      - "Two nights each in Kathmandu and Pokhara in twin or double rooms at three-star hotels, including breakfast."
-      - "Eight guesthouse nights on the trail, with twin-sharing accommodation up to Lower Sinuwa and dormitory-style rooms beyond it."
-    - title: Meals and drinking water
+      - "Twin-sharing/double accommodation in a 3-star hotel in Kathmandu for 2 nights including breakfast. (Private room accommodation can be organized at an extra cost)"
+      - "Twin-sharing/double accommodation in a 3-star hotel in Pokhara for 2 nights including breakfast. (Private room accommodation can be organized at an extra cost)"
+      - "Twin-sharing guesthouse accommodation up to Lower Sinuwa and dormitory-style guesthouse accommodation beyond Lower Sinuwa in the Annapurna region for 8 nights."
+    - title: "Meals & Drinking Water"
       items:
-      - "Breakfast, lunch and dinner during the trek, with tea or coffee at each meal."
-      - "Seasonal fruit after dinner on trekking days and a farewell dinner on the final night in Nepal."
-      - "Drinking water purified with a filter or purification tablets during the trek."
-    - title: Transport
+      - "All your standard meals during the trek (Breakfast, Lunch, and Dinner) including a tea or coffee with each meal."
+      - "Fresh seasonal fruits each day after dinner during the trek."
+      - "A farewell dinner on the last night in Nepal."
+      - "Purified drinking water during the trek using Water Filter or water purification tablets."
+    - title: "Transportation & Domestic Flight"
       items:
-      - "International and domestic airport transfers by tourist vehicle."
-      - "Round-trip Kathmandu–Pokhara domestic flights."
-      - "Private vehicle transfers from Pokhara to Birethanti and from Jhinu Danda to Pokhara."
-    - title: Guides and porters
+      - "All (international and domestic) airport transfers on a tourist vehicle"
+      - "Flight from Kathmandu - Pokhara - Kathmandu"
+      - "Private tourist vehicle from Pokhara to Birethanti and from Jhinu to Pokhara"
+    - title: "Guide and Staff"
       items:
-      - "Locally recruited, government-licensed, English-speaking trekking guide trained in wilderness first aid. Two guides for groups of more than seven."
-      - "One porter for every two trekkers. Personal baggage allowance is 15 kg per trekker, with 12 kg carried by the porter and 3 kg in your daypack."
-      - "Wages, accommodation, meals, gear, insurance and medical supplies for trek staff."
-    - title: Permits and equipment
+      - "Experienced, wilderness first-aid trained, government licensed, English speaking, and locally recruited trekking guide (2 guides for group size more than 7 people)."
+      - "Porters during the trek for carrying luggage (1 porter for every 2 clients) Total 15 kg per member as personal baggage. (12 kgs at luggage & 3 kg at backpack)."
+      - "Wages, accommodation, meals, gear, insurance, and medications for all staff."
+    - title: "Permits"
       items:
-      - "Annapurna Conservation Area Permit and Trekkers’ Information Management System (TIMS) card."
-      - "Duffel or kit bag, trekking map, first-aid kit with pulse oximeter, and a trip completion certificate."
-      - "Administrative expenses and government taxes."
+      - "Annapurna Conservation Area Permit"
+      - "TIMS (Trekkers' Information Management System) card"
+    - title: "Benefits and Takeaways"
+      items:
+      - "Duffel/kit bag, trekking map."
+      - "A comprehensive first aid kit, including an Oximeter to check pulse and oxygen levels daily in the mountains."
+      - "Trip completion certificate."
+    - title: "Administrative & Taxes"
+      items:
+      - "All administrative expenses and government taxes."
     exclusions:
-    - "Lunch and dinner in Kathmandu and Pokhara, except for the included farewell dinner."
-    - "International airfare, airport departure taxes and the Nepal entry visa."
-    - "Travel insurance with high-altitude emergency evacuation coverage."
-    - "Beverages outside the included meal drinks and purified trekking water, including bottled or boiled water."
-    - "Tips for guides and porters, personal trekking equipment and expenses for services outside the included list."
-    faqs:
-    - question: "Do we stay overnight at Annapurna Base Camp?"
-      answer: "Day 8 is spent at Machhapuchhre Base Camp. On Day 9 you visit Annapurna Base Camp early, then descend to Deurali for the night."
-    - question: "Which permits are included?"
-      answer: "The package includes the Annapurna Conservation Area Permit and the TIMS card."
-    - question: "Which meals are included?"
-      answer: "Breakfast is included at the city hotels. The package includes three meals each day on the trek and the farewell dinner on your final night in Nepal."
+    - "Meals (lunch and dinner) in Kathmandu and Pokhara"
+    - "International flight fare and airport departure tax"
+    - "Nepal Entry Visa"
+    - "Travel insurance along with high-altitude emergency evacuation coverage"
+    - "Any beverages including bottled and boiled water"
+    - "Tips for guide and porters."
+    - "Personal trekking gear and equipment. Any expenses other than the items listed under What's Included."
 
 annapurna-circuit-trek:
     name: "Annapurna Circuit Trek"
