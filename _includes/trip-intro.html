@@ -49,7 +49,7 @@
                 href="{% link enquiry.html %}?{{ trip_request_query }}">Enquire about this
                 {% if include.kind == 'trekking' %}trek{% elsif include.kind == 'expeditions' %}climb{% else %}trip{% endif %}
             </a>
-            {% if site.form_endpoint %}
+            {% if site.form_endpoint and page.hide_booking_action != true %}
                 <a class="trip-download" href="{% link booking.html %}?{{ trip_request_query }}">Request a booking</a>
             {% endif %}
             {% assign td_download_path = td_trip.download | replace: '//assets/', '/assets/' %}{% assign td_download = site.static_files | where: 'path', td_download_path | first %}{% if td_download %}
