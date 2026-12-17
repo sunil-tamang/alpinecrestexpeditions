@@ -163,6 +163,10 @@
   role: Director
   category: board-of-directors
   description: Sandip Gabuja is the director of Alpine Crest Expeditions.
+  trainings:
+    - course: Introductory Rock Climbing Training
+      provider_short: NMIA
+      institution: Nepal Mountaineering Instructors Association
 
 # SAMPLE / PLACEHOLDER — Operations Director*
 

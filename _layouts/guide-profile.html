@@ -11,7 +11,9 @@ layout: default
 <article class="guide-portfolio guide-cv" aria-labelledby="guide-profile-name">
  <p class="guide-cv-brand">ALPINE CREST EXPEDITIONS · NEPAL</p>
  <div class="guide-cv-grid">
-  {% if profile_photo %}<figure class="guide-portrait"><img src="{{ profile_photo | relative_url }}" alt="{{ profile_name | escape }}" width="900" height="1200" fetchpriority="high"></figure>{% endif %}
+  {% if profile_photo %}<figure class="guide-portrait"><img src="{{ profile_photo | relative_url }}" alt="{{ profile_name | escape }}" width="900" height="1200" fetchpriority="high"></figure>{% elsif profile_member.category == 'board-of-directors' %}
+  <figure class="guide-portrait"><img src="{{ '/assets/css/images/bg/peakbg.webp' | relative_url }}" alt="" width="900" height="1200" fetchpriority="high"></figure>
+  {% endif %}
   <section class="guide-identity">
    <p class="guide-kicker">{{ profile_role | escape }}</p>
    <h1 id="guide-profile-name">{{ profile_name | escape }}</h1>
@@ -28,8 +30,17 @@ layout: default
   <div class="guide-cv-records">
    {% if profile_member.experience.size > 0 %}<section><h2 class="guide-kicker">Experience</h2><ul class="guide-cv-list">{% for item in profile_member.experience %}<li><p class="guide-cv-date">{{ item.years | default: item.year | escape }}</p><div><h3>{{ item.role | escape }}</h3><p>{{ item.description | escape }}</p></div></li>{% endfor %}</ul></section>{% endif %}
    {% if profile_member.mountains.size > 0 %}<section><h2 class="guide-kicker">Selected summits</h2><ul class="guide-cv-list">{% for mountain in profile_member.mountains %}<li><p class="guide-cv-date">{{ mountain.years | join: ', ' }}</p><div><h3>{{ mountain.name | escape }}</h3><p>{{ mountain.summited }} {% if mountain.summited == 1 %}ascent{% else %}ascents{% endif %}</p></div></li>{% endfor %}</ul></section>{% endif %}
-   {% if profile_member.trainings.size > 0 %}<section><h2 class="guide-kicker">Education &amp; training</h2><ul class="guide-cv-list">{% for training in profile_member.trainings %}<li><p class="guide-cv-date">{{ training.year }}</p><div><h3>{{ training.course | escape }}</h3>{% if training.institution %}<p>{{ training.institution | escape }}</p>{% endif %}</div></li>{% endfor %}</ul></section>{% endif %}
-   {% unless profile_member.experience.size > 0 or profile_member.mountains.size > 0 or profile_member.trainings.size > 0 %}<a class="guide-plan" href="{{ '/contact/' | relative_url }}">Contact our team</a>{% endunless %}
+   {% if profile_member.trainings.size > 0 %}<section><h2 class="guide-kicker">Education &amp; training</h2><ul class="guide-cv-list">{% for training in profile_member.trainings %}<li><p class="guide-cv-date">{{ training.year | default: training.provider_short | escape }}</p><div><h3>{{ training.course | escape }}</h3>{% if training.institution %}<p>{{ training.institution | escape }}</p>{% endif %}</div></li>{% endfor %}</ul></section>{% endif %}
+   {% unless profile_member.experience.size > 0 or profile_member.mountains.size > 0 or profile_member.trainings.size > 0 %}{% if profile_member.category == 'board-of-directors' %}
+   <section>
+    <h2 class="guide-kicker">Alpine Crest Expeditions</h2>
+    <ul class="guide-cv-list">
+     <li><p>Office</p><div><h3>{{ site.address | escape }}</h3></div></li>
+     <li><p>Email</p><div style="overflow-wrap:anywhere"><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></div></li>
+     <li><p>Phone</p><div><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone | escape }}</a></div></li>
+    </ul>
+   </section>
+   {% else %}<a class="guide-plan" href="{{ '/contact/' | relative_url }}">Contact our team</a>{% endif %}{% endunless %}
   </div>
  </div>
  <div class="guide-profile-signoff"><a href="{% link _legal/team.html %}">Our team</a><a href="{{ '/enquiry/' | relative_url }}?guide={{ page.slug | url_encode }}">Plan your journey</a></div>

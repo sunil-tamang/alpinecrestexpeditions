@@ -101,16 +101,26 @@ keywords: "Himalayan expeditions, Nepal climbing, guided expeditions, Ama Dablam
 
 
   
+  {% assign reviews = site.data.home-testimonials %}
+  {% if reviews.size > 0 %}
   <section class="home-reviews home-wrap home-section" aria-labelledby="home-reviews-title" aria-roledescription="carousel">
-    <header class="home-reviews-heading"><div><p class="home-label">THE ALPINE CREST EXPERIENCE</p><h2 id="home-reviews-title">Good company.<br>Lasting memories.</h2></div><p>Words from the trail.</p></header>
+    <header class="home-reviews-heading"><div><p class="home-label">THE ALPINE CREST EXPERIENCE</p><h2 id="home-reviews-title">Good company.<br>Lasting memories.</h2></div><p>{% assign examples = reviews | where: 'sample', true %}{% if examples.size > 0 %}Illustrative reviews{% else %}Words from the trail.{% endif %}</p></header>
     <div class="home-reviews-track" id="home-reviews-track">
-     {% for review in site.data.home-testimonials %}<figure class="home-review" data-review-index="{{ forloop.index0 }}"{% if forloop.index > 3 %} hidden{% endif %}>
-      <span class="home-review-mark" aria-hidden="true">“</span><blockquote>{{ review.text }}</blockquote><figcaption><span class="home-review-avatar" aria-hidden="true">{{ review.name | slice: 0 | upcase }}</span><span><strong>{{ review.name }}</strong><span>{{ review.trip }}</span>{% if review.sample %}<small>Sample review</small>{% endif %}</span></figcaption>
+     {% for review in reviews %}<figure class="home-review" data-review-index="{{ forloop.index0 }}"{% if forloop.index > 3 %} hidden{% endif %}>
+      <span class="home-review-mark" aria-hidden="true">“</span><blockquote>{{ review.text | escape }}</blockquote><figcaption><span class="home-review-avatar" aria-hidden="true">{{ review.name | slice: 0 | upcase }}</span><span><strong>{{ review.name | escape }}</strong><span>{{ review.trip | escape }}</span></span></figcaption>
      </figure>{% endfor %}
     </div>
-    <div class="home-reviews-bottom"><p class="home-review-notice">{% assign sample_reviews = site.data.home-testimonials | where: 'sample', true %}{% if sample_reviews.size > 0 %}Illustrative reviews — replace with verified guest feedback.{% endif %}</p><div class="home-reviews-controls"><button type="button" data-review-step="-1" aria-label="Previous reviews" aria-controls="home-reviews-track">←</button><button type="button" class="home-reviews-pause" aria-pressed="false" aria-controls="home-reviews-track">Pause slideshow</button><button type="button" data-review-step="1" aria-label="Next reviews" aria-controls="home-reviews-track">→</button></div></div>
-    <div class="home-reviews-dots" aria-label="Select a review">{% for review in site.data.home-testimonials %}<button type="button" data-review-select="{{ forloop.index0 }}" aria-label="Show review {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %} aria-controls="home-reviews-track"></button>{% endfor %}</div>
+    <div class="home-reviews-bottom"><span aria-hidden="true"></span><div class="home-reviews-controls"><button type="button" data-review-step="-1" aria-label="Previous reviews" aria-controls="home-reviews-track">←</button><button type="button" class="home-reviews-pause" aria-pressed="false" aria-controls="home-reviews-track">Pause slideshow</button><button type="button" data-review-step="1" aria-label="Next reviews" aria-controls="home-reviews-track">→</button></div></div>
+    <div class="home-reviews-dots" aria-label="Select a review">{% for review in reviews %}<button type="button" data-review-select="{{ forloop.index0 }}" aria-label="Show review {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %} aria-controls="home-reviews-track"></button>{% endfor %}</div>
   </section>
+  {% else %}
+  <section class="home-wrap home-section" aria-labelledby="home-feedback-title">
+    <header class="home-reviews-heading">
+      <div><p class="home-label">THE ALPINE CREST EXPERIENCE</p><h2 id="home-feedback-title">How was your trip?</h2></div>
+      <p><a href="mailto:{{ site.email | escape }}?subject=Trip%20feedback">Share your experience with us ↗</a></p>
+    </header>
+  </section>
+  {% endif %}
 
 
 
